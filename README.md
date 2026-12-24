@@ -12,7 +12,7 @@ Flash Browser pairs **Chromium 87.0.4280.141** with **Adobe Flash Player 32.0.0.
 > Chromium 87 and Flash Player no longer receive security fixes. **Flash runs automatically on every HTTP and HTTPS site by default**, including embedded content. Avoid entering personal information.
 
 > [!NOTE]
-> ChatGPT Codex assisted with all of Flash Browser code and documentation. AI-generated code and instructions may contain errors.
+> ChatGPT Codex assisted with all of Flash Browser's code and documentation. AI-generated code and instructions may contain errors.
 
 ## Download
 
