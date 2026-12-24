@@ -1,25 +1,92 @@
-# Flash Browser Portable 1.0.0 • Windows source
+<div align="center">
+  <img src="Win64/home/icon.png" alt="" width="80">
+  <h1>Flash Browser</h1>
+  <p>Play classic Flash games, revisit archived websites, and open local SWF files on Windows.</p>
+  <p><strong>v1.0.0</strong> · Windows x64 and x86 · Portable · 53 interface languages</p>
+  <p><a href="#download">Download</a> · <a href="#play-a-flash-game">Play a game</a> · <a href="#control-flash-playback">Playback settings</a> · <a href="#build-from-source">Build from source</a></p>
+</div>
 
-Open **Win64** for x64 or **Win32** for x86. Each folder is an independent Cargo project with its own pinned engine, plug-in checksums, artwork, tests and build tools. Start in that folder's README.md. Keep the two build directories separate.
+Flash Browser pairs **Chromium 87.0.4280.141** with **Adobe Flash Player 32.0.0.371**. It runs Flash content through the original PPAPI plug-in. A Rust launcher manages the portable profile, local files, extensions, and Windows taskbar shortcut.
 
-## Where to edit
+> [!WARNING]
+> Chromium 87 and Flash Player no longer receive security fixes. **Flash runs automatically on every HTTP and HTTPS site by default**, including embedded content. Avoid entering personal information.
 
-| Feature | Files in either edition |
-|---|---|
-| Launcher and Windows file picker | src/main.rs, src/win.rs |
-| Taskbar identity, shortcut and restart handling | src/taskbar.rs |
-| Portable settings, Flash permissions and SWF viewer | src/browser.rs, portable.json, assets/player.html |
-| Extension discovery and CRX validation | src/extensions.rs, src/crx.rs |
-| Built-in new tab | home/index.html, home/native.js, home/home.css, home/_locales, tools/native_home.py |
-| Menus and print behavior | tools/menu.py |
-| Settings, About and language packs | tools/settings.py, tools/simple_settings.py, tools/about_security.py, tools/branding.py |
-| Icons and Windows metadata | assets, build.rs, tools/brand.py |
-| Distribution | tools/package.py, START HERE.txt, NOTICES.txt, CHROMIUM-LICENSE.txt |
+> [!NOTE]
+> ChatGPT Codex assisted with all of Flash Browser code and documentation. AI-generated code and instructions may contain errors.
 
-The active Home page is built into Chromium. Some earlier Home extension files and tests remain for reference. Run the packager after editing Home or other browser resources. The Rust build alone only updates the launcher and its embedded assets.
+## Download
 
-## External components
+Open **Releases** on this repository and expand **Assets** under version 1.0.0. Choose the portable ZIP for your Windows system.
 
-The browser uses prebuilt Chromium 87.0.4280.141 and Adobe Flash Player 32.0.0.371 PPAPI. This archive contains the Flash Browser project and its customization tools. It excludes third-party browser binaries, the upstream Chromium tree, proprietary Adobe source, user profiles and build caches. Each edition's NOTICES.txt lists input sources, checksums and licensing information. Chromium source is available at https://chromium.googlesource.com/chromium/src/+/refs/tags/87.0.4280.141/ .
+| Windows system | File |
+| --- | --- |
+| 64-bit Windows 10 or 11 | `FlashBrowser-1.0.0-Portable-Win64.zip` |
+| 32-bit Windows 10 | `FlashBrowser-1.0.0-Portable-Win32.zip` |
 
-Both runtimes are unsupported. Flash is enabled automatically for HTTP and HTTPS by default.
+Unsure which one to choose? Open **Settings → System → About** in Windows and check **System type**.
+
+1. Extract the entire ZIP into a writable folder. Avoid commas in the folder path.
+2. Launch **`FlashBrowser.exe`**. No installation is required.
+3. To pin it to the taskbar, right-click the **Flash Browser** shortcut created in that folder after the first launch. If you move the folder, open the launcher again and replace the old pin.
+
+The **Code → Download ZIP** option on GitHub downloads the project source. To run the browser without compiling it, use a portable release above.
+
+## Play a Flash game
+
+**From your computer** — Run `Open SWF.cmd` and choose a `.swf` file, or drag the file onto `FlashBrowser.exe`. If prompted, click the plug-in area and select **Allow**.
+
+**From a website** — Enter the address of a trusted Flash site in the address bar. The bundled player handles compatible content automatically.
+
+If a game opens to a blank screen, it may need files or services from its original website. The local player restricts networking and script access. A standalone SWF is the best choice for offline play.
+
+## Control Flash playback
+
+Close all browser windows before editing `portable.json`. To limit automatic playback to one site, replace the value of `flash_sites` with the origin you trust. For example, this configuration allows automatic playback on the specified HTTPS site only.
+
+```json
+{
+  "flash": true,
+  "flash_sites": ["https://www.minigamers.com", "https://www.macrojuegos.com"],
+  "home": true,
+  "extensions": []
+}
+```
+
+- **Ask first** — Set `"flash_sites": []`, restart, and turn on **Ask first** at `chrome://settings/content/flash`.
+- **Disable the bundled player** — Set `"flash": false` and restart.
+
+The site list persists across restarts. Chromium clears permissions granted manually at the end of a session.
+
+## Add extensions
+
+Place a trusted, compatible **Manifest V2** extension in the `Extensions` folder and restart Flash Browser. Use a signed `.crx` file or an unpacked folder with `manifest.json` at its top level. No configuration edit is needed.
+
+Open `chrome://extensions` to check what loaded. Chromium 87 does not support modern Manifest V3 extensions in this build. Review each extension before adding it because it can run with its requested permissions without a separate installation prompt.
+
+## Everyday controls
+
+| Task | How |
+| --- | --- |
+| Open Flash Browser Home | Press **Ctrl+T** |
+| Show or hide the bookmarks bar | Press **Ctrl+Shift+B** |
+| Change the interface language | Open **Settings → Languages**, select a display language, and relaunch |
+| Toggle hardware acceleration | Open **Settings → System** and restart |
+| Back up bookmarks and settings | Close the browser and copy the `Data` folder |
+
+Home follows the browser language and uses Google for searches. Downloads go to the Windows Downloads folder by default. Password saving, automatic sign-in, and printing are disabled.
+
+## Build from source
+
+Each edition has its own Rust project, build instructions, and checksums for the required binaries.
+
+- [Windows x64 build guide](Win64/README.md)
+- [Windows x86 build guide](Win32/README.md)
+- [Source layout and dependencies](DEVELOPMENT.md)
+
+The project includes the Rust launcher, Home page, Chromium customization tools, and tests. Building the full portable distribution requires the matching prebuilt Chromium archive and an authorized Adobe Flash Player plug-in.
+
+## Credits and notices
+
+Based on the original FlashBrowser project by Maatt and contributors. Thanks to the Chromium Authors and Hibbiki for the Windows Chromium builds.
+
+See the [Chromium license](Win64/CHROMIUM-LICENSE.txt) and the [x64](Win64/NOTICES.txt) or [x86](Win32/NOTICES.txt) notices for component credits and licensing details. Adobe Flash Player is proprietary. Flash Browser is an independent project and is not affiliated with or endorsed by Adobe or Google.
