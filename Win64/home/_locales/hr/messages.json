@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Nova kartica"
+  },
+  "done": {
+    "message": "Gotovo"
+  },
+  "extensions": {
+    "message": "Proširenja"
+  },
+  "settings": {
+    "message": "Postavke"
+  },
+  "passwords": {
+    "message": "Zaporke"
+  },
+  "history": {
+    "message": "Povijest"
+  },
+  "bookmarks": {
+    "message": "Knjižne oznake"
+  },
+  "downloads": {
+    "message": "Preuzimanje"
+  },
+  "customize": {
+    "message": "Prilagodi"
+  },
+  "appearance": {
+    "message": "Prikaz"
+  },
+  "engine": {
+    "message": "Tražilica"
+  },
+  "system": {
+    "message": "Sustav"
+  },
+  "light": {
+    "message": "Svijetlo"
+  },
+  "dark": {
+    "message": "Tamno"
+  },
+  "clock": {
+    "message": "Vrijeme"
+  },
+  "query": {
+    "message": "Potražite ili upišite web-adresu"
+  },
+  "invalid": {
+    "message": "Nevažeći URL"
+  },
+  "search": {
+    "message": "Traži"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Upravljanje zaporkama"
+  }
+}

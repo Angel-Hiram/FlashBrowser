@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "নতুন ট্যাব"
+  },
+  "done": {
+    "message": "হয়ে গেছে"
+  },
+  "extensions": {
+    "message": "এক্সটেনশানসমূহ"
+  },
+  "settings": {
+    "message": "সেটিংস"
+  },
+  "passwords": {
+    "message": "পাসওয়ার্ড"
+  },
+  "history": {
+    "message": "ইতিহাস"
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "downloads": {
+    "message": "ডাউনলোড"
+  },
+  "customize": {
+    "message": "কাস্টমাইজ করুন"
+  },
+  "appearance": {
+    "message": "উপস্থিতি"
+  },
+  "engine": {
+    "message": "সার্চ ইঞ্জিন"
+  },
+  "system": {
+    "message": "সিস্টেম"
+  },
+  "light": {
+    "message": "আলো"
+  },
+  "dark": {
+    "message": "অন্ধকার"
+  },
+  "clock": {
+    "message": "সময়"
+  },
+  "query": {
+    "message": "ওয়েব ঠিকানা খুঁজুন বা লিখুন"
+  },
+  "invalid": {
+    "message": "ভুল ইউআরএল"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "flash": {
+    "message": "ফ্ল্যাশ"
+  },
+  "managePasswords": {
+    "message": "পাসওয়ার্ডগুলি পরিচালনা করুন"
+  }
+}

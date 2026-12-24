@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Nueva pestaña"
+  },
+  "done": {
+    "message": "Listo"
+  },
+  "extensions": {
+    "message": "Extensiones"
+  },
+  "settings": {
+    "message": "Configuración"
+  },
+  "passwords": {
+    "message": "Contraseñas"
+  },
+  "history": {
+    "message": "Historial"
+  },
+  "bookmarks": {
+    "message": "Marcadores"
+  },
+  "downloads": {
+    "message": "Descargas"
+  },
+  "customize": {
+    "message": "Personalizar"
+  },
+  "appearance": {
+    "message": "Aspecto"
+  },
+  "engine": {
+    "message": "Buscador"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Oscuro"
+  },
+  "clock": {
+    "message": "Hora"
+  },
+  "query": {
+    "message": "Busca o escribe una dirección web"
+  },
+  "invalid": {
+    "message": "La URL no es válida"
+  },
+  "search": {
+    "message": "Buscar"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Administrar contraseñas"
+  }
+}

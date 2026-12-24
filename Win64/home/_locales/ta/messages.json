@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "புதிய தாவல்"
+  },
+  "done": {
+    "message": "முடிந்தது"
+  },
+  "extensions": {
+    "message": "நீட்டிப்புகள்"
+  },
+  "settings": {
+    "message": "அமைப்புகள்"
+  },
+  "passwords": {
+    "message": "கடவுச்சொற்கள்"
+  },
+  "history": {
+    "message": "வரலாறு"
+  },
+  "bookmarks": {
+    "message": "புக்மார்க்குகள்"
+  },
+  "downloads": {
+    "message": "பதிவிறக்கங்கள்"
+  },
+  "customize": {
+    "message": "பிரத்தியேகமாக்கு"
+  },
+  "appearance": {
+    "message": "தோற்றம்"
+  },
+  "engine": {
+    "message": "தேடல் இன்ஜின்"
+  },
+  "system": {
+    "message": "அமைப்பு"
+  },
+  "light": {
+    "message": "வெளிச்சம்"
+  },
+  "dark": {
+    "message": "அடர்"
+  },
+  "clock": {
+    "message": "நேரம்"
+  },
+  "query": {
+    "message": "தேடவும் அல்லது இணைய முகவரியை உள்ளிடவும்"
+  },
+  "invalid": {
+    "message": "தவறான URL"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "flash": {
+    "message": "ஃப்ளாஷ்"
+  },
+  "managePasswords": {
+    "message": "கடவுச்சொற்களை நிர்வகி"
+  }
+}

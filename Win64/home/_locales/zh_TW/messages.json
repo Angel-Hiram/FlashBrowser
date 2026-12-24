@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "新分頁"
+  },
+  "done": {
+    "message": "完成"
+  },
+  "extensions": {
+    "message": "擴充功能"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "passwords": {
+    "message": "密碼"
+  },
+  "history": {
+    "message": "歷史記錄"
+  },
+  "bookmarks": {
+    "message": "書籤"
+  },
+  "downloads": {
+    "message": "下載"
+  },
+  "customize": {
+    "message": "自訂"
+  },
+  "appearance": {
+    "message": "外觀"
+  },
+  "engine": {
+    "message": "搜尋引擎"
+  },
+  "system": {
+    "message": "系統"
+  },
+  "light": {
+    "message": "淺色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "clock": {
+    "message": "時間"
+  },
+  "query": {
+    "message": "搜尋或輸入網址"
+  },
+  "invalid": {
+    "message": "網址無效"
+  },
+  "search": {
+    "message": "搜尋"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "管理密碼"
+  }
+}

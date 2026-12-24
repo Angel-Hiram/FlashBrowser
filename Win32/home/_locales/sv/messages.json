@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Ny flik"
+  },
+  "done": {
+    "message": "Klart"
+  },
+  "extensions": {
+    "message": "Tillägg"
+  },
+  "settings": {
+    "message": "Inställningar"
+  },
+  "passwords": {
+    "message": "Lösenord"
+  },
+  "history": {
+    "message": "Historik"
+  },
+  "bookmarks": {
+    "message": "Bokmärken"
+  },
+  "downloads": {
+    "message": "Nedladdningar"
+  },
+  "customize": {
+    "message": "Anpassa"
+  },
+  "appearance": {
+    "message": "Utseende"
+  },
+  "engine": {
+    "message": "Sökmotor"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Ljus"
+  },
+  "dark": {
+    "message": "Mörk"
+  },
+  "clock": {
+    "message": "Tid"
+  },
+  "query": {
+    "message": "Skriv en sökning eller en webbadress"
+  },
+  "invalid": {
+    "message": "Ogiltig webbadress"
+  },
+  "search": {
+    "message": "Sök"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Hantera lösenord"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Uus vaheleht"
+  },
+  "done": {
+    "message": "Valmis"
+  },
+  "extensions": {
+    "message": "Laiendused"
+  },
+  "settings": {
+    "message": "Seaded"
+  },
+  "passwords": {
+    "message": "Paroolid"
+  },
+  "history": {
+    "message": "Ajalugu"
+  },
+  "bookmarks": {
+    "message": "Järjehoidjad"
+  },
+  "downloads": {
+    "message": "Allalaadimised"
+  },
+  "customize": {
+    "message": "Kohandamine"
+  },
+  "appearance": {
+    "message": "Välimus"
+  },
+  "engine": {
+    "message": "Otsingumootor"
+  },
+  "system": {
+    "message": "Süsteem"
+  },
+  "light": {
+    "message": "Hele"
+  },
+  "dark": {
+    "message": "Tume"
+  },
+  "clock": {
+    "message": "Aeg"
+  },
+  "query": {
+    "message": "Otsige või sisestage veebiaadress"
+  },
+  "invalid": {
+    "message": "Sobimatu URL"
+  },
+  "search": {
+    "message": "Otsi"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Paroolide haldamine"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Filă nouă"
+  },
+  "done": {
+    "message": "Terminat"
+  },
+  "extensions": {
+    "message": "Extensii"
+  },
+  "settings": {
+    "message": "Setări"
+  },
+  "passwords": {
+    "message": "Parole"
+  },
+  "history": {
+    "message": "Istoric"
+  },
+  "bookmarks": {
+    "message": "Marcaje"
+  },
+  "downloads": {
+    "message": "Descărcări"
+  },
+  "customize": {
+    "message": "Personalizează"
+  },
+  "appearance": {
+    "message": "Aspect"
+  },
+  "engine": {
+    "message": "Motor de căutare"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Luminos"
+  },
+  "dark": {
+    "message": "Întunecat"
+  },
+  "clock": {
+    "message": "Oră"
+  },
+  "query": {
+    "message": "Caută sau introdu adresa web"
+  },
+  "invalid": {
+    "message": "Adresă URL nevalidă"
+  },
+  "search": {
+    "message": "Caută"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Gestionați parolele"
+  }
+}

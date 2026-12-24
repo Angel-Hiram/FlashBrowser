@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Neuer Tab"
+  },
+  "done": {
+    "message": "Fertig"
+  },
+  "extensions": {
+    "message": "Erweiterungen"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "passwords": {
+    "message": "Passwörter"
+  },
+  "history": {
+    "message": "Verlauf"
+  },
+  "bookmarks": {
+    "message": "Lesezeichen"
+  },
+  "downloads": {
+    "message": "Downloads"
+  },
+  "customize": {
+    "message": "Anpassen"
+  },
+  "appearance": {
+    "message": "Darstellung"
+  },
+  "engine": {
+    "message": "Suchmaschine"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Hell"
+  },
+  "dark": {
+    "message": "Dunkel"
+  },
+  "clock": {
+    "message": "Zeit"
+  },
+  "query": {
+    "message": "Suchbegriff oder Webadresse eingeben"
+  },
+  "invalid": {
+    "message": "Ungültige URL"
+  },
+  "search": {
+    "message": "Durchsuchen"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Passwörter verwalten"
+  }
+}

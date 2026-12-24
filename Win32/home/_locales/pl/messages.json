@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Nowa karta"
+  },
+  "done": {
+    "message": "Gotowe"
+  },
+  "extensions": {
+    "message": "Rozszerzenia"
+  },
+  "settings": {
+    "message": "Ustawienia"
+  },
+  "passwords": {
+    "message": "Hasła"
+  },
+  "history": {
+    "message": "Historia"
+  },
+  "bookmarks": {
+    "message": "Zakładki"
+  },
+  "downloads": {
+    "message": "Pobrane pliki"
+  },
+  "customize": {
+    "message": "Dostosuj"
+  },
+  "appearance": {
+    "message": "Wygląd"
+  },
+  "engine": {
+    "message": "Wyszukiwarka"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Jasny"
+  },
+  "dark": {
+    "message": "Ciemny"
+  },
+  "clock": {
+    "message": "Godzina"
+  },
+  "query": {
+    "message": "Wyszukaj lub wpisz adres internetowy"
+  },
+  "invalid": {
+    "message": "Nieprawidłowy URL"
+  },
+  "search": {
+    "message": "Szukaj"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Zarządzaj hasłami"
+  }
+}

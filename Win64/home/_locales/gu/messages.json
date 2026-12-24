@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "નવું ટૅબ"
+  },
+  "done": {
+    "message": "થઈ ગયું"
+  },
+  "extensions": {
+    "message": "એક્સ્ટેન્શન્સ"
+  },
+  "settings": {
+    "message": "સેટિંગ્સ"
+  },
+  "passwords": {
+    "message": "પાસવર્ડ"
+  },
+  "history": {
+    "message": "ઇતિહાસ"
+  },
+  "bookmarks": {
+    "message": "બુકમાર્ક"
+  },
+  "downloads": {
+    "message": "ડાઉનલોડ્સ"
+  },
+  "customize": {
+    "message": "કસ્ટમાઇઝ કરો"
+  },
+  "appearance": {
+    "message": "દેખાવ"
+  },
+  "engine": {
+    "message": "શોધ એન્જિન"
+  },
+  "system": {
+    "message": "સિસ્ટમ"
+  },
+  "light": {
+    "message": "આછું"
+  },
+  "dark": {
+    "message": "ઘાટું"
+  },
+  "clock": {
+    "message": "સમય"
+  },
+  "query": {
+    "message": "વેબ ઍડ્રેસ શોધો અથવા લખો"
+  },
+  "invalid": {
+    "message": "અમાન્ય URL"
+  },
+  "search": {
+    "message": "શોધો"
+  },
+  "flash": {
+    "message": "ફ્લેશ"
+  },
+  "managePasswords": {
+    "message": "પાસવર્ડ્સનું સંચાલન કરો"
+  }
+}

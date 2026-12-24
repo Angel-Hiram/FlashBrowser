@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Új lap"
+  },
+  "done": {
+    "message": "Kész"
+  },
+  "extensions": {
+    "message": "Bővítmények"
+  },
+  "settings": {
+    "message": "Beállítások"
+  },
+  "passwords": {
+    "message": "Jelszavak"
+  },
+  "history": {
+    "message": "Előzmények"
+  },
+  "bookmarks": {
+    "message": "Könyvjelzők"
+  },
+  "downloads": {
+    "message": "Letöltések"
+  },
+  "customize": {
+    "message": "Testreszabás"
+  },
+  "appearance": {
+    "message": "Megjelenés"
+  },
+  "engine": {
+    "message": "Keresőmotor"
+  },
+  "system": {
+    "message": "Rendszer"
+  },
+  "light": {
+    "message": "Világos"
+  },
+  "dark": {
+    "message": "Sötét"
+  },
+  "clock": {
+    "message": "Idő"
+  },
+  "query": {
+    "message": "Keressen, vagy írjon be internetcímet"
+  },
+  "invalid": {
+    "message": "Érvénytelen URL"
+  },
+  "search": {
+    "message": "Keresés"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Jelszavak kezelése"
+  }
+}

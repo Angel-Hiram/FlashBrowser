@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Нов раздел"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "extensions": {
+    "message": "Разширения"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "passwords": {
+    "message": "Пароли"
+  },
+  "history": {
+    "message": "История"
+  },
+  "bookmarks": {
+    "message": "Отметки"
+  },
+  "downloads": {
+    "message": "Изтегляния"
+  },
+  "customize": {
+    "message": "Персонализиране"
+  },
+  "appearance": {
+    "message": "Облик"
+  },
+  "engine": {
+    "message": "Търсеща машина"
+  },
+  "system": {
+    "message": "Система"
+  },
+  "light": {
+    "message": "Светло"
+  },
+  "dark": {
+    "message": "Тъмно"
+  },
+  "clock": {
+    "message": "Време"
+  },
+  "query": {
+    "message": "Потърсете нещо или въведете уеб адрес"
+  },
+  "invalid": {
+    "message": "Невалиден URL адрес"
+  },
+  "search": {
+    "message": "Търсене"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Управление на паролите"
+  }
+}

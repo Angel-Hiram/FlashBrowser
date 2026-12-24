@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Tab Baru"
+  },
+  "done": {
+    "message": "Selesai"
+  },
+  "extensions": {
+    "message": "Ekstensi"
+  },
+  "settings": {
+    "message": "Setelan"
+  },
+  "passwords": {
+    "message": "Sandi"
+  },
+  "history": {
+    "message": "Histori"
+  },
+  "bookmarks": {
+    "message": "Bookmark"
+  },
+  "downloads": {
+    "message": "Download"
+  },
+  "customize": {
+    "message": "Sesuaikan"
+  },
+  "appearance": {
+    "message": "Tampilan"
+  },
+  "engine": {
+    "message": "Mesin telusur"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Terang"
+  },
+  "dark": {
+    "message": "Gelap"
+  },
+  "clock": {
+    "message": "Waktu"
+  },
+  "query": {
+    "message": "Telusuri atau ketik alamat web"
+  },
+  "invalid": {
+    "message": "URL tidak valid"
+  },
+  "search": {
+    "message": "Telusuri"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Kelola sandi"
+  }
+}

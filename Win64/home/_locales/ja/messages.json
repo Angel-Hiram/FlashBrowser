@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "新しいタブ"
+  },
+  "done": {
+    "message": "完了"
+  },
+  "extensions": {
+    "message": "拡張機能"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "passwords": {
+    "message": "パスワード"
+  },
+  "history": {
+    "message": "履歴"
+  },
+  "bookmarks": {
+    "message": "ブックマーク"
+  },
+  "downloads": {
+    "message": "ダウンロード"
+  },
+  "customize": {
+    "message": "カスタマイズ"
+  },
+  "appearance": {
+    "message": "デザイン"
+  },
+  "engine": {
+    "message": "検索エンジン"
+  },
+  "system": {
+    "message": "システム"
+  },
+  "light": {
+    "message": "明"
+  },
+  "dark": {
+    "message": "暗"
+  },
+  "clock": {
+    "message": "時間"
+  },
+  "query": {
+    "message": "検索語句またはウェブアドレスを入力"
+  },
+  "invalid": {
+    "message": "無効なURL"
+  },
+  "search": {
+    "message": "検索"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "パスワードを管理"
+  }
+}

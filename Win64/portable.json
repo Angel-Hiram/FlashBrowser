@@ -1,0 +1,5 @@
+{
+  "flash": true,
+  "flash_sites": ["http://*", "https://*"],
+  "home": true
+}

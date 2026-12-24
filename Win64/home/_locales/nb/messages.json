@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Ny fane"
+  },
+  "done": {
+    "message": "Ferdig"
+  },
+  "extensions": {
+    "message": "Utvidelser"
+  },
+  "settings": {
+    "message": "Innstillinger"
+  },
+  "passwords": {
+    "message": "Passord"
+  },
+  "history": {
+    "message": "Logg"
+  },
+  "bookmarks": {
+    "message": "Bokmerker"
+  },
+  "downloads": {
+    "message": "Nedlastinger"
+  },
+  "customize": {
+    "message": "Tilpass"
+  },
+  "appearance": {
+    "message": "Utseende"
+  },
+  "engine": {
+    "message": "Søkemotor"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Lys"
+  },
+  "dark": {
+    "message": "Mørk"
+  },
+  "clock": {
+    "message": "Klokkeslett"
+  },
+  "query": {
+    "message": "Skriv inn søkeord eller en nettadresse"
+  },
+  "invalid": {
+    "message": "Ugyldig nettadresse"
+  },
+  "search": {
+    "message": "Søk"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Administrer passord"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "כרטיסייה חדשה"
+  },
+  "done": {
+    "message": "בוצע"
+  },
+  "extensions": {
+    "message": "תוספים"
+  },
+  "settings": {
+    "message": "הגדרות"
+  },
+  "passwords": {
+    "message": "סיסמאות"
+  },
+  "history": {
+    "message": "היסטוריה"
+  },
+  "bookmarks": {
+    "message": "סימניות"
+  },
+  "downloads": {
+    "message": "הורדות"
+  },
+  "customize": {
+    "message": "התאמה אישית"
+  },
+  "appearance": {
+    "message": "מראה"
+  },
+  "engine": {
+    "message": "מנוע חיפוש"
+  },
+  "system": {
+    "message": "מערכת"
+  },
+  "light": {
+    "message": "בהיר"
+  },
+  "dark": {
+    "message": "כהה"
+  },
+  "clock": {
+    "message": "שעה"
+  },
+  "query": {
+    "message": "יש להזין ביטוי לחיפוש או כתובת אינטרנט"
+  },
+  "invalid": {
+    "message": "כתובת אתר לא חוקית"
+  },
+  "search": {
+    "message": "חיפוש"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "ניהול סיסמאות"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Tab Baharu"
+  },
+  "done": {
+    "message": "Selesai"
+  },
+  "extensions": {
+    "message": "Pelanjutan"
+  },
+  "settings": {
+    "message": "Tetapan"
+  },
+  "passwords": {
+    "message": "Kata laluan"
+  },
+  "history": {
+    "message": "Sejarah"
+  },
+  "bookmarks": {
+    "message": "Penanda buku"
+  },
+  "downloads": {
+    "message": "Muat turun"
+  },
+  "customize": {
+    "message": "Peribadikan"
+  },
+  "appearance": {
+    "message": "Tampilan"
+  },
+  "engine": {
+    "message": "Enjin carian"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Cahaya"
+  },
+  "dark": {
+    "message": "Gelap"
+  },
+  "clock": {
+    "message": "Masa"
+  },
+  "query": {
+    "message": "Cari atau taip alamat web"
+  },
+  "invalid": {
+    "message": "URL tidak sah"
+  },
+  "search": {
+    "message": "Carian"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Urus kata laluan"
+  }
+}

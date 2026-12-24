@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Google",
+    "keyword": "google.com",
+    "search_url": "{google:baseURL}search?q={searchTerms}&{google:RLZ}{google:originalQueryForSuggestion}{google:assistedQueryStats}{google:searchFieldtrialParameter}{google:iOSSearchLanguage}{google:searchClient}{google:sourceId}{google:contextualSearchVersion}ie={inputEncoding}",
+    "encoding": "UTF-8",
+    "id": 1,
+    "alternate_urls": [
+      "{google:baseURL}#q={searchTerms}",
+      "{google:baseURL}search#q={searchTerms}",
+      "{google:baseURL}webhp#q={searchTerms}",
+      "{google:baseURL}s#q={searchTerms}",
+      "{google:baseURL}s?q={searchTerms}"
+    ],
+    "favicon_url": "https://www.google.com/images/branding/product/ico/googleg_lodp.ico",
+    "image_url": "{google:baseURL}searchbyimage/upload",
+    "image_url_post_params": "encoded_image={google:imageThumbnail},image_url={google:imageURL},sbisrc={google:imageSearchSource},original_width={google:imageOriginalWidth},original_height={google:imageOriginalHeight}",
+    "suggest_url": "{google:baseSuggestURL}search?{google:searchFieldtrialParameter}client={google:suggestClient}&gs_ri={google:suggestRid}&xssi=t&q={searchTerms}&{google:inputType}{google:omniboxFocusType}{google:cursorPosition}{google:currentPageUrl}{google:pageClassification}{google:searchVersion}{google:sessionToken}{google:prefetchQuery}sugkey={google:suggestAPIKeyParameter}"
+  }
+]

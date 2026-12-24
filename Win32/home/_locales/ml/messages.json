@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "പുതിയ ടാബ്"
+  },
+  "done": {
+    "message": "പൂർത്തിയാക്കി"
+  },
+  "extensions": {
+    "message": "വിപുലീകരണങ്ങള്‍"
+  },
+  "settings": {
+    "message": "ക്രമീകരണങ്ങള്‍"
+  },
+  "passwords": {
+    "message": "പാസ്‌വേഡുകള്‍"
+  },
+  "history": {
+    "message": "ചരിത്രം"
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "downloads": {
+    "message": "ഡൌണ്‍ലോഡുകള്‍"
+  },
+  "customize": {
+    "message": "ഇച്ഛാനുസൃതമാക്കുക"
+  },
+  "appearance": {
+    "message": "കാഴ്ച്ച"
+  },
+  "engine": {
+    "message": "തിരയൽ യന്ത്രം"
+  },
+  "system": {
+    "message": "സിസ്റ്റം"
+  },
+  "light": {
+    "message": "ലൈറ്റ്"
+  },
+  "dark": {
+    "message": "ഇരുണ്ടത്"
+  },
+  "clock": {
+    "message": "സമയം"
+  },
+  "query": {
+    "message": "വെബ് വിലാസം തിരയൂ/ ടൈപ്പ് ചെയ്യൂ"
+  },
+  "invalid": {
+    "message": "URL അസാധുവാണ്"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "flash": {
+    "message": "ഫ്ലാഷ്"
+  },
+  "managePasswords": {
+    "message": "പാസ്‌വേഡുകൾ നിയന്ത്രിക്കുക"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "برگهٔ جدید"
+  },
+  "done": {
+    "message": "تمام"
+  },
+  "extensions": {
+    "message": "افزونه‌ها"
+  },
+  "settings": {
+    "message": "تنظیمات"
+  },
+  "passwords": {
+    "message": "گذرواژه‌ها"
+  },
+  "history": {
+    "message": "سابقه"
+  },
+  "bookmarks": {
+    "message": "نشانک‌ها"
+  },
+  "downloads": {
+    "message": "بارگیری‌ها"
+  },
+  "customize": {
+    "message": "سفارشی کردن"
+  },
+  "appearance": {
+    "message": "شکل ظاهری"
+  },
+  "engine": {
+    "message": "موتور جستجو"
+  },
+  "system": {
+    "message": "سیستم"
+  },
+  "light": {
+    "message": "روشن"
+  },
+  "dark": {
+    "message": "تاریک"
+  },
+  "clock": {
+    "message": "زمان"
+  },
+  "query": {
+    "message": "نشانی وب را جستجو یا تایپ کنید"
+  },
+  "invalid": {
+    "message": "نشانی وب نامعتبر"
+  },
+  "search": {
+    "message": "جستجو"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "مدیریت گذرواژه‌ها"
+  }
+}

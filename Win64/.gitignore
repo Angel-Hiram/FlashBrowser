@@ -1,0 +1,9 @@
+/target/
+/dist/
+/vendor/
+/Data/
+/Downloads/
+*.exe
+*.dll
+*.7z
+*.zip

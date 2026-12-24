@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Bagong Tab"
+  },
+  "done": {
+    "message": "Tapos na"
+  },
+  "extensions": {
+    "message": "Mga Extension"
+  },
+  "settings": {
+    "message": "Mga Setting"
+  },
+  "passwords": {
+    "message": "Mga Password"
+  },
+  "history": {
+    "message": "History"
+  },
+  "bookmarks": {
+    "message": "Mga Bookmark"
+  },
+  "downloads": {
+    "message": "Mga Download "
+  },
+  "customize": {
+    "message": "I-customize"
+  },
+  "appearance": {
+    "message": "Hitsura"
+  },
+  "engine": {
+    "message": "Search engine"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Maliwanag"
+  },
+  "dark": {
+    "message": "Madilim"
+  },
+  "clock": {
+    "message": "Oras"
+  },
+  "query": {
+    "message": "Maghanap o mag-type ng web address"
+  },
+  "invalid": {
+    "message": "Di-wastong URL"
+  },
+  "search": {
+    "message": "Hanapin"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Pamahalaan ang mga password"
+  }
+}

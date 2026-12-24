@@ -1,0 +1,124 @@
+FLASH BROWSER 1.0.0   /   WINDOWS x64
+
+This is a legacy browser for trusted Flash content. Chromium 87 and Adobe
+Flash Player 32.0.0.371 are unsupported and have known vulnerabilities. 
+Flash runs automatically on all HTTP and HTTPS sites by default. This includes
+embedded content. Use only trusted sites in an isolated environment, preferably
+a disposable VM. Avoid sensitive accounts. Use a supported browser for daily use.
+
+START
+  1. Extract the whole ZIP into a writable folder without commas. A short path
+     on a local or removable drive works best. No installation is required.
+  2. Open FlashBrowser.exe. Always use this launcher for the portable profile.
+  3. Hardware acceleration is under Settings > System. Restart after changing
+     it. This build was tested under Wine with hardware acceleration off.
+
+DOWNLOADS AND BROWSER DATA
+  Files save automatically to your Windows Downloads folder by default.
+  Change the destination or enable a prompt at chrome://settings/downloads.
+  Files already downloaded stay where they are.
+
+PIN TO THE WINDOWS TASKBAR
+  Open FlashBrowser.exe, then find
+  the generated Flash Browser shortcut in the same folder. Right-click
+  that shortcut and choose Pin to taskbar. On Windows 11, you may need
+  Show more options first. Leave Browser\chrome.exe alone.
+  After moving the folder, open the launcher again and replace your pin.
+  Replace older pins that launch with a custom graphics setting.
+
+HOME AND SEARCH
+  Press Ctrl+T or click + to open Home with an empty address bar.
+  Type in the address bar or the search field on Home and press Enter.
+  Home is built in and does not require an extension. The bookmarks bar
+  is hidden by default. Press Ctrl+Shift+B to toggle it.
+  Incognito keeps its own start page. Set "home" to false in portable.json
+  with all windows closed if you want the standard Chromium page.
+  Google is the only built-in search engine for Home and the address bar.
+  Ctrl+Shift+O opens Bookmarks. Open Settings from the browser menu.
+  Home uses the display language from Settings, Languages. Close all
+  windows and reopen FlashBrowser.exe after a language change.
+
+PLAY FLASH
+  Open SWF.cmd lets you choose a local Flash file. You can also drop a .swf
+  file onto FlashBrowser.exe. Click the plug-in area and choose Allow.
+  The local player disables script access and networking for the Flash file.
+  Standalone Flash files work best. Some games need their original website or
+  companion files. Local player HTML files in Data\Player reference original
+  paths, so reopen the SWF after moving it.
+
+  The launcher reads flash_sites in portable.json on each start. The default
+  matches all HTTP and HTTPS sites. Chromium may label the rules as managed.
+  These rules take priority over its temporary site choices. No Windows
+  registry changes are needed. To limit automatic playback, close all browser
+  windows and replace the flash_sites line in portable.json with one of these.
+
+  Only allow automatic playback on the specified HTTPS site
+    "flash_sites": ["https://www.macrojuegos.com"],
+
+  Return to Chromium permission prompts for websites
+    "flash_sites": [],
+
+  For manual approval, turn on Ask first at chrome://settings/content/flash.
+  Chromium clears manual grants after a session. The flash_sites list persists.
+  Local files still use the normal Flash prompt. To disable the bundled player,
+  set "flash" to false and restart using FlashBrowser.exe.
+
+EXTENSIONS
+  Only use trusted Manifest V2 extensions compatible with Chromium 87.
+  Every extension in this folder can run with its requested permissions
+  without a separate installation prompt. Review the files before adding them.
+  A valid signature checks integrity. It does not establish trust.
+
+  1. Close all Flash Browser windows and let the browser exit.
+  2. Put a signed .crx file or an unpacked folder directly under Extensions.
+     Examples
+       Extensions\Example.crx
+       Extensions\My Add-on\manifest.json
+     Extract ordinary ZIP files first. The manifest must be at the top level
+     of each unpacked folder. Keep only one copy of each extension.
+  3. Start FlashBrowser.exe. Check chrome://extensions for loaded items.
+     No Developer mode or portable.json change is needed.
+
+  To update, replace the .crx or folder while the browser is closed.
+  To remove, move it out of Extensions. Reopen FlashBrowser.exe after either
+  change. No online updates or background folder monitoring are performed.
+  The old extensions list in portable.json is ignored, including on upgrades.
+  Move any disabled or untrusted items out before starting the new build.
+
+  CRX2 and CRX3 describe packaging. Neither enables Manifest V3.
+  For packages with the same signing key the newest compatible version wins.
+  Keep the same key for updates to retain the ID. An unpacked extension
+  without a key can change ID when its location changes.
+
+  Data\Extensions.log lists selected files and skipped packages on startup.
+  Chromium may still reject an incompatible extension. Use a short installation
+  path without commas. CRX archives must be signed, stored or deflated, at
+  most 96 MiB each and at most 256 MiB unpacked. Links are unsupported.
+  Data\Crx contains generated copies only. To reclaim space or repair the
+  cache, close the browser and delete Data\Crx. Keep your original packages.
+
+PRIVACY AND AUTOFILL
+  New installs start with these options switched off.
+  * Browser sign-in, search and URL suggestions, search and browsing
+    improvement
+  * Saving and filling payment methods, site checks for payment methods
+  * Offering to save passwords, automatic website sign-in
+  * Saving and filling addresses
+
+  The launcher turns off built-in password saving and automatic sign-in
+  on every start. Previously stored passwords and site cookies remain.
+  Start with a fresh folder to keep old sign-ins out of this browser.
+  Avoid third-party password managers and sensitive accounts here.
+
+MOVE OR BACK UP
+  Close the browser, wait for all processes to exit, then copy the entire
+  FlashBrowser folder. Data\User Data contains the profile. Data\Cache is
+  the disk cache. Check the save location when downloading after a move.
+  Downloads are separate from the portable data. Windows may keep
+  temporary files, recent-file records or other traces.
+
+  Use Ctrl+T for a tab, Ctrl+Shift+N for Incognito, Ctrl+D to bookmark and
+  Ctrl+Shift+Delete to clear browser data.
+
+  For support and license details see NOTICES.txt. This package has no
+  automatic updater. The launcher and Chromium are unsigned.

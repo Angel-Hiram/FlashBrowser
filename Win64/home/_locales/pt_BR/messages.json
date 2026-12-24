@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Nova guia"
+  },
+  "done": {
+    "message": "Concluído"
+  },
+  "extensions": {
+    "message": "Extensões"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "passwords": {
+    "message": "Senhas"
+  },
+  "history": {
+    "message": "Histórico"
+  },
+  "bookmarks": {
+    "message": "Favoritos"
+  },
+  "downloads": {
+    "message": "Downloads"
+  },
+  "customize": {
+    "message": "Personalizar"
+  },
+  "appearance": {
+    "message": "Aparência"
+  },
+  "engine": {
+    "message": "Mecanismo de pesquisa"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Escuro"
+  },
+  "clock": {
+    "message": "Tempo"
+  },
+  "query": {
+    "message": "Pesquisar ou digitar endereço da Web"
+  },
+  "invalid": {
+    "message": "URL inválido"
+  },
+  "search": {
+    "message": "Pesquisar"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Gerenciar senhas"
+  }
+}

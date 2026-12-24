@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Nuova scheda"
+  },
+  "done": {
+    "message": "Fine"
+  },
+  "extensions": {
+    "message": "Estensioni"
+  },
+  "settings": {
+    "message": "Impostazioni"
+  },
+  "passwords": {
+    "message": "Password"
+  },
+  "history": {
+    "message": "Cronologia"
+  },
+  "bookmarks": {
+    "message": "Preferiti"
+  },
+  "downloads": {
+    "message": "Download"
+  },
+  "customize": {
+    "message": "Personalizza"
+  },
+  "appearance": {
+    "message": "Aspetto"
+  },
+  "engine": {
+    "message": "Motore di ricerca"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Chiaro"
+  },
+  "dark": {
+    "message": "Scuro"
+  },
+  "clock": {
+    "message": "Ora"
+  },
+  "query": {
+    "message": "Cerca o digita un indirizzo web"
+  },
+  "invalid": {
+    "message": "URL non valido"
+  },
+  "search": {
+    "message": "Cerca"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Gestisci password"
+  }
+}

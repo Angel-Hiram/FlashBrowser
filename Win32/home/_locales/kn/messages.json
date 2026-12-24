@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "ಹೊಸ ಟ್ಯಾಬ್"
+  },
+  "done": {
+    "message": "ಮುಗಿದಿದೆ"
+  },
+  "extensions": {
+    "message": "ವಿಸ್ತರಣೆಗಳು"
+  },
+  "settings": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "passwords": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು"
+  },
+  "history": {
+    "message": "ಇತಿಹಾಸ"
+  },
+  "bookmarks": {
+    "message": "ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು"
+  },
+  "downloads": {
+    "message": "ಡೌನ್‌ಲೋಡ್‌ಗಳು"
+  },
+  "customize": {
+    "message": "ಕಸ್ಟಮೈಸ್"
+  },
+  "appearance": {
+    "message": "ಗೋಚರತೆ"
+  },
+  "engine": {
+    "message": "ಹುಡುಕಾಟ ಇಂಜಿನ್"
+  },
+  "system": {
+    "message": "ಸಿಸ್ಟಂ"
+  },
+  "light": {
+    "message": "ತಿಳಿ"
+  },
+  "dark": {
+    "message": "ಗಾಢ"
+  },
+  "clock": {
+    "message": "ಸಮಯ"
+  },
+  "query": {
+    "message": "ವೆಬ್ ವಿಳಾಸವನ್ನು ಹುಡುಕಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ"
+  },
+  "invalid": {
+    "message": "ಅಮಾನ್ಯ URL"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "flash": {
+    "message": "ಫ್ಲ್ಯಾಶ್‌"
+  },
+  "managePasswords": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Ny fane"
+  },
+  "done": {
+    "message": "Udfør"
+  },
+  "extensions": {
+    "message": "Udvidelser"
+  },
+  "settings": {
+    "message": "Indstillinger"
+  },
+  "passwords": {
+    "message": "Adgangskoder"
+  },
+  "history": {
+    "message": "Historik"
+  },
+  "bookmarks": {
+    "message": "Bogmærker"
+  },
+  "downloads": {
+    "message": "Downloads"
+  },
+  "customize": {
+    "message": "Tilpas"
+  },
+  "appearance": {
+    "message": "Udseende"
+  },
+  "engine": {
+    "message": "Søgemaskine"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Lys"
+  },
+  "dark": {
+    "message": "Mørk"
+  },
+  "clock": {
+    "message": "Tid"
+  },
+  "query": {
+    "message": "Søg, eller skriv webadresse"
+  },
+  "invalid": {
+    "message": "Ugyldig webadresse"
+  },
+  "search": {
+    "message": "Søg"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Administrer adgangskoder"
+  }
+}

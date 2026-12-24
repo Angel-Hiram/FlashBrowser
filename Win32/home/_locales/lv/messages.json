@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Jauna cilne"
+  },
+  "done": {
+    "message": "Gatavs"
+  },
+  "extensions": {
+    "message": "Paplašinājumi"
+  },
+  "settings": {
+    "message": "Iestatījumi"
+  },
+  "passwords": {
+    "message": "Paroles"
+  },
+  "history": {
+    "message": "Vēsture"
+  },
+  "bookmarks": {
+    "message": "Grāmatzīmes"
+  },
+  "downloads": {
+    "message": "Lejupielādes"
+  },
+  "customize": {
+    "message": "Piemērot"
+  },
+  "appearance": {
+    "message": "Izskats"
+  },
+  "engine": {
+    "message": "Meklētājprogramma"
+  },
+  "system": {
+    "message": "Sistēma"
+  },
+  "light": {
+    "message": "Gaišs"
+  },
+  "dark": {
+    "message": "Tumšs"
+  },
+  "clock": {
+    "message": "Laiks"
+  },
+  "query": {
+    "message": "Meklējiet vai ievadiet tīmekļa adresi"
+  },
+  "invalid": {
+    "message": "Nederīgs URL"
+  },
+  "search": {
+    "message": "Meklēt"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Pārvaldīt paroles"
+  }
+}

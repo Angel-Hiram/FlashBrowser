@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "New Tab"
+  },
+  "done": {
+    "message": "Done"
+  },
+  "extensions": {
+    "message": "Extensions"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "passwords": {
+    "message": "Passwords"
+  },
+  "history": {
+    "message": "History"
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "downloads": {
+    "message": "Downloads"
+  },
+  "customize": {
+    "message": "Customize"
+  },
+  "appearance": {
+    "message": "Appearance"
+  },
+  "engine": {
+    "message": "Search engine"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Light"
+  },
+  "dark": {
+    "message": "Dark"
+  },
+  "clock": {
+    "message": "Time"
+  },
+  "query": {
+    "message": "Search or type web address"
+  },
+  "invalid": {
+    "message": "Invalid URL"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Manage passwords"
+  }
+}

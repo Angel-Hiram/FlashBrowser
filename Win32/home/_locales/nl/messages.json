@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Nieuw tabblad"
+  },
+  "done": {
+    "message": "Klaar"
+  },
+  "extensions": {
+    "message": "Extensies"
+  },
+  "settings": {
+    "message": "Instellingen"
+  },
+  "passwords": {
+    "message": "Wachtwoorden"
+  },
+  "history": {
+    "message": "Geschiedenis"
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "downloads": {
+    "message": "Downloads"
+  },
+  "customize": {
+    "message": "Aanpassen"
+  },
+  "appearance": {
+    "message": "Vormgeving"
+  },
+  "engine": {
+    "message": "Zoekmachine"
+  },
+  "system": {
+    "message": "Systeem"
+  },
+  "light": {
+    "message": "Licht"
+  },
+  "dark": {
+    "message": "Donker"
+  },
+  "clock": {
+    "message": "Tijd"
+  },
+  "query": {
+    "message": "Zoek of typ een webadres"
+  },
+  "invalid": {
+    "message": "Ongeldige URL"
+  },
+  "search": {
+    "message": "Zoeken"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Wachtwoorden beheren"
+  }
+}

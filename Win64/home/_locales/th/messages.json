@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "แท็บใหม่"
+  },
+  "done": {
+    "message": "เสร็จสิ้น"
+  },
+  "extensions": {
+    "message": "ส่วนขยาย"
+  },
+  "settings": {
+    "message": "การตั้งค่า"
+  },
+  "passwords": {
+    "message": "รหัสผ่าน"
+  },
+  "history": {
+    "message": "ประวัติการเข้าชม"
+  },
+  "bookmarks": {
+    "message": "บุ๊กมาร์ก"
+  },
+  "downloads": {
+    "message": "ดาวน์โหลด"
+  },
+  "customize": {
+    "message": "กำหนดค่า"
+  },
+  "appearance": {
+    "message": "ลักษณะที่ปรากฏ"
+  },
+  "engine": {
+    "message": "เครื่องมือค้นหา"
+  },
+  "system": {
+    "message": "ระบบ"
+  },
+  "light": {
+    "message": "สว่าง"
+  },
+  "dark": {
+    "message": "มืด"
+  },
+  "clock": {
+    "message": "เวลา"
+  },
+  "query": {
+    "message": "ค้นหาหรือพิมพ์ที่อยู่เว็บ"
+  },
+  "invalid": {
+    "message": "URL ไม่ถูกต้อง"
+  },
+  "search": {
+    "message": "ค้นหา"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "จัดการรหัสผ่าน"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Yeni Sekme"
+  },
+  "done": {
+    "message": "Bitti"
+  },
+  "extensions": {
+    "message": "Uzantılar"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "passwords": {
+    "message": "Şifreler"
+  },
+  "history": {
+    "message": "Geçmiş"
+  },
+  "bookmarks": {
+    "message": "Favoriler"
+  },
+  "downloads": {
+    "message": "İndirilenler"
+  },
+  "customize": {
+    "message": "Özelleştir"
+  },
+  "appearance": {
+    "message": "Görünüm"
+  },
+  "engine": {
+    "message": "Arama motoru"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Açık"
+  },
+  "dark": {
+    "message": "Koyu"
+  },
+  "clock": {
+    "message": "Zaman"
+  },
+  "query": {
+    "message": "Web adresini arayın veya yazın"
+  },
+  "invalid": {
+    "message": "Geçersiz URL"
+  },
+  "search": {
+    "message": "Ara"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Şifreleri yönet"
+  }
+}

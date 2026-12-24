@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Νέα καρτέλα"
+  },
+  "done": {
+    "message": "Ολοκληρώθηκε"
+  },
+  "extensions": {
+    "message": "Επεκτάσεις"
+  },
+  "settings": {
+    "message": "Ρυθμίσεις"
+  },
+  "passwords": {
+    "message": "Κωδ. πρόσβασης"
+  },
+  "history": {
+    "message": "Ιστορικό"
+  },
+  "bookmarks": {
+    "message": "Σελιδοδείκτες"
+  },
+  "downloads": {
+    "message": "Λήψεις"
+  },
+  "customize": {
+    "message": "Προσαρμογή"
+  },
+  "appearance": {
+    "message": "Εμφάνιση"
+  },
+  "engine": {
+    "message": "Μηχανή αναζήτησης"
+  },
+  "system": {
+    "message": "Σύστημα"
+  },
+  "light": {
+    "message": "Ανοιχτόχρωμο"
+  },
+  "dark": {
+    "message": "Σκούρο"
+  },
+  "clock": {
+    "message": "Ώρα"
+  },
+  "query": {
+    "message": "Αναζητήστε ή πληκτρ. μια διεύθ. ιστού"
+  },
+  "invalid": {
+    "message": "Μη έγκυρη διεύθ. URL"
+  },
+  "search": {
+    "message": "Αναζήτηση"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Διαχείριση κωδικών πρόσβασης"
+  }
+}

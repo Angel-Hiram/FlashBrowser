@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Kichupo Kipya"
+  },
+  "done": {
+    "message": "Nimemaliza"
+  },
+  "extensions": {
+    "message": "Viendelezi"
+  },
+  "settings": {
+    "message": "Mipangilio"
+  },
+  "passwords": {
+    "message": "Manenosiri"
+  },
+  "history": {
+    "message": "Historia"
+  },
+  "bookmarks": {
+    "message": "Alamisho"
+  },
+  "downloads": {
+    "message": "Vipakuliwa"
+  },
+  "customize": {
+    "message": "Binafsisha"
+  },
+  "appearance": {
+    "message": "Sura"
+  },
+  "engine": {
+    "message": "Mtambo wa utafutaji"
+  },
+  "system": {
+    "message": "Mfumo"
+  },
+  "light": {
+    "message": "Mwangaza"
+  },
+  "dark": {
+    "message": "Giza"
+  },
+  "clock": {
+    "message": "Muda"
+  },
+  "query": {
+    "message": "Tafuta au andika anwani ya wavuti"
+  },
+  "invalid": {
+    "message": "URL si sahihi"
+  },
+  "search": {
+    "message": "Tafuta"
+  },
+  "flash": {
+    "message": "Mmweko"
+  },
+  "managePasswords": {
+    "message": "Dhibiti manenosiri"
+  }
+}

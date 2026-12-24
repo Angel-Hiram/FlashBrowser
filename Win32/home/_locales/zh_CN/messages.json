@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "新标签页"
+  },
+  "done": {
+    "message": "完成"
+  },
+  "extensions": {
+    "message": "扩展程序"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "passwords": {
+    "message": "密码"
+  },
+  "history": {
+    "message": "历史记录"
+  },
+  "bookmarks": {
+    "message": "书签"
+  },
+  "downloads": {
+    "message": "下载内容"
+  },
+  "customize": {
+    "message": "自定义"
+  },
+  "appearance": {
+    "message": "外观"
+  },
+  "engine": {
+    "message": "搜索引擎"
+  },
+  "system": {
+    "message": "系统"
+  },
+  "light": {
+    "message": "浅色调"
+  },
+  "dark": {
+    "message": "深色调"
+  },
+  "clock": {
+    "message": "时间"
+  },
+  "query": {
+    "message": "搜索或输入网址"
+  },
+  "invalid": {
+    "message": "网址无效"
+  },
+  "search": {
+    "message": "搜索"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "管理密码"
+  }
+}

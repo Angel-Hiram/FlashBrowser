@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "علامة تبويب جديدة"
+  },
+  "done": {
+    "message": "تم"
+  },
+  "extensions": {
+    "message": "الإضافات"
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "passwords": {
+    "message": "كلمات المرور"
+  },
+  "history": {
+    "message": "السجل"
+  },
+  "bookmarks": {
+    "message": "الإشارات المرجعية"
+  },
+  "downloads": {
+    "message": "الملفات التي تم تنزيلها"
+  },
+  "customize": {
+    "message": "تخصيص"
+  },
+  "appearance": {
+    "message": "المظهر"
+  },
+  "engine": {
+    "message": "محرك البحث"
+  },
+  "system": {
+    "message": "النظام"
+  },
+  "light": {
+    "message": "فاتح"
+  },
+  "dark": {
+    "message": "داكن"
+  },
+  "clock": {
+    "message": "الوقت"
+  },
+  "query": {
+    "message": "البحث عن عنوان الويب أو إدخاله"
+  },
+  "invalid": {
+    "message": "‏عنوان URL غير صالح"
+  },
+  "search": {
+    "message": "البحث"
+  },
+  "flash": {
+    "message": "الفلاش"
+  },
+  "managePasswords": {
+    "message": "إدارة كلمات المرور"
+  }
+}

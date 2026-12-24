@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "కొత్త ట్యాబ్"
+  },
+  "done": {
+    "message": "పూర్తయింది"
+  },
+  "extensions": {
+    "message": "ఎక్స్‌టెన్షన్‌లు"
+  },
+  "settings": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "passwords": {
+    "message": "పాస్‌వర్డ్‌లు"
+  },
+  "history": {
+    "message": "హిస్టరీ"
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "downloads": {
+    "message": "డౌన్‌లోడ్‌లు"
+  },
+  "customize": {
+    "message": "అనుకూలీకరించు"
+  },
+  "appearance": {
+    "message": "కనిపించే తీరు"
+  },
+  "engine": {
+    "message": "సెర్చ్ ఇంజిన్"
+  },
+  "system": {
+    "message": "సిస్టమ్"
+  },
+  "light": {
+    "message": "లేత"
+  },
+  "dark": {
+    "message": "ముదురు"
+  },
+  "clock": {
+    "message": "సమయం"
+  },
+  "query": {
+    "message": "వెతకండి లేదా వెబ్ చిరునామా టైప్ చేయండి"
+  },
+  "invalid": {
+    "message": "URL చెల్లదు"
+  },
+  "search": {
+    "message": "సెర్చ్"
+  },
+  "flash": {
+    "message": "ఫ్లాష్"
+  },
+  "managePasswords": {
+    "message": "పాస్‌వర్డ్‌లను నిర్వహించండి"
+  }
+}

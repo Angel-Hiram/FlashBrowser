@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Thẻ mới"
+  },
+  "done": {
+    "message": "Xong"
+  },
+  "extensions": {
+    "message": "Tiện ích"
+  },
+  "settings": {
+    "message": "Cài đặt"
+  },
+  "passwords": {
+    "message": "Mật khẩu"
+  },
+  "history": {
+    "message": "Lịch sử"
+  },
+  "bookmarks": {
+    "message": "Dấu trang"
+  },
+  "downloads": {
+    "message": "Tệp đã tải xuống"
+  },
+  "customize": {
+    "message": "Tùy chỉnh"
+  },
+  "appearance": {
+    "message": "Hình thức"
+  },
+  "engine": {
+    "message": "Công cụ tìm kiếm"
+  },
+  "system": {
+    "message": "Hệ thống"
+  },
+  "light": {
+    "message": "Sáng"
+  },
+  "dark": {
+    "message": "Tối"
+  },
+  "clock": {
+    "message": "Thời gian"
+  },
+  "query": {
+    "message": "Tìm kiếm hoặc nhập địa chỉ web"
+  },
+  "invalid": {
+    "message": "URL không hợp lệ"
+  },
+  "search": {
+    "message": "Tìm kiếm"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Quản lý mật khẩu"
+  }
+}

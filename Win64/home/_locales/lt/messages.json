@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Naujas skirtukas"
+  },
+  "done": {
+    "message": "Atlikta"
+  },
+  "extensions": {
+    "message": "Plėtiniai"
+  },
+  "settings": {
+    "message": "Nustatymai"
+  },
+  "passwords": {
+    "message": "Slaptažodžiai"
+  },
+  "history": {
+    "message": "Istorija"
+  },
+  "bookmarks": {
+    "message": "Žymės"
+  },
+  "downloads": {
+    "message": "Atsisiuntimai"
+  },
+  "customize": {
+    "message": "Tinkinti"
+  },
+  "appearance": {
+    "message": "Išvaizda"
+  },
+  "engine": {
+    "message": "Paieškos variklis"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Šviesi"
+  },
+  "dark": {
+    "message": "Tamsi"
+  },
+  "clock": {
+    "message": "Laikas"
+  },
+  "query": {
+    "message": "Iešk. arba įveskite žiniatinklio adr."
+  },
+  "invalid": {
+    "message": "Netinkamas URL"
+  },
+  "search": {
+    "message": "Ieškoti"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Tvarkyti slaptažodžius"
+  }
+}

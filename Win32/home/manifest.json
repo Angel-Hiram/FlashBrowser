@@ -1,0 +1,26 @@
+{
+  "name": "Flash Browser Home",
+  "description": "__MSG_newTab__ \u00b7 Flash Browser",
+  "version": "1.0.0",
+  "manifest_version": 2,
+  "minimum_chrome_version": "87",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvQsogt8ZrdDkB+vo2CMHgz+p3YJdCjYqcNWX/ds/IajsxXLziWPhVyvx0mXoznqcENlcua5cwR6/LsdK59jR3SEIC33SPgUt1dwnCpVhvHwKIu2PJvLze48HRSJoNNlxmDWnErYehaiurpRa5xLEa7LPE52jYlz7akU+lXYtwcb94kVnYKF0vyDB5dK5NjB326e3SMavOz3v0av4tebq/c36HM4LlN3qccMGf1z6kBWEZdiJdxsbGPEEU0/6oZ+2C59a4u5Krwz6r2mSsqALrFdDHNOKlxrwAIS1ymwAqcN/DDJIaZQt31tWhQpBq6PQ2/SiX/tx0fZ+7lsH/dQRDQIDAQAB",
+  "permissions": [
+    "search",
+    "tabs"
+  ],
+  "icons": {
+    "128": "icon.png"
+  },
+  "background": {
+    "scripts": [
+      "action.js"
+    ],
+    "persistent": false
+  },
+  "content_security_policy": "script-src 'self'; object-src 'none'; connect-src 'none'; img-src 'self' data:; style-src 'self'; base-uri 'none'",
+  "default_locale": "en",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  }
+}

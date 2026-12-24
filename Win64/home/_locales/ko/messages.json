@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "새 탭"
+  },
+  "done": {
+    "message": "완료"
+  },
+  "extensions": {
+    "message": "확장 프로그램"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "passwords": {
+    "message": "비밀번호"
+  },
+  "history": {
+    "message": "방문 기록"
+  },
+  "bookmarks": {
+    "message": "북마크"
+  },
+  "downloads": {
+    "message": "다운로드"
+  },
+  "customize": {
+    "message": "맞춤설정"
+  },
+  "appearance": {
+    "message": "모양"
+  },
+  "engine": {
+    "message": "검색엔진"
+  },
+  "system": {
+    "message": "시스템"
+  },
+  "light": {
+    "message": "밝게"
+  },
+  "dark": {
+    "message": "어둡게"
+  },
+  "clock": {
+    "message": "시간"
+  },
+  "query": {
+    "message": "웹 주소 검색 또는 입력"
+  },
+  "invalid": {
+    "message": "URL이 올바르지 않습니다."
+  },
+  "search": {
+    "message": "검색"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "비밀번호 관리"
+  }
+}

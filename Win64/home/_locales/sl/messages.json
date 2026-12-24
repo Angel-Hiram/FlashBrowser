@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Nov zavihek"
+  },
+  "done": {
+    "message": "Končano"
+  },
+  "extensions": {
+    "message": "Razširitve"
+  },
+  "settings": {
+    "message": "Nastavitve"
+  },
+  "passwords": {
+    "message": "Gesla"
+  },
+  "history": {
+    "message": "Zgodovina"
+  },
+  "bookmarks": {
+    "message": "Zaznamki"
+  },
+  "downloads": {
+    "message": "Prenosi"
+  },
+  "customize": {
+    "message": "Prilagodi"
+  },
+  "appearance": {
+    "message": "Videz"
+  },
+  "engine": {
+    "message": "Iskalnik"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Svetlo"
+  },
+  "dark": {
+    "message": "Temno"
+  },
+  "clock": {
+    "message": "Čas"
+  },
+  "query": {
+    "message": "Iščite ali vnesite spletni naslov"
+  },
+  "invalid": {
+    "message": "Neveljaven URL"
+  },
+  "search": {
+    "message": "Išči"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Upravljanje gesel"
+  }
+}

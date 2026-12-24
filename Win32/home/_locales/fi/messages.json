@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Uusi välilehti"
+  },
+  "done": {
+    "message": "Valmis"
+  },
+  "extensions": {
+    "message": "Laajennukset"
+  },
+  "settings": {
+    "message": "Asetukset"
+  },
+  "passwords": {
+    "message": "Salasanat"
+  },
+  "history": {
+    "message": "Historia"
+  },
+  "bookmarks": {
+    "message": "Kirjanmerkit"
+  },
+  "downloads": {
+    "message": "Lataukset"
+  },
+  "customize": {
+    "message": "Muokkaa"
+  },
+  "appearance": {
+    "message": "Ulkoasu"
+  },
+  "engine": {
+    "message": "Hakukone"
+  },
+  "system": {
+    "message": "Järjestelmä"
+  },
+  "light": {
+    "message": "Vaalea"
+  },
+  "dark": {
+    "message": "Tumma"
+  },
+  "clock": {
+    "message": "Aika"
+  },
+  "query": {
+    "message": "Hae tai kirjoita verkko-osoite"
+  },
+  "invalid": {
+    "message": "Virheellinen URL-osoite"
+  },
+  "search": {
+    "message": "Haku"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Hallitse salasanoja"
+  }
+}

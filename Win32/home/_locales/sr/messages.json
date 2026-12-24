@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Нова картица"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "extensions": {
+    "message": "Додаци"
+  },
+  "settings": {
+    "message": "Подешавања"
+  },
+  "passwords": {
+    "message": "Лозинке"
+  },
+  "history": {
+    "message": "Историја"
+  },
+  "bookmarks": {
+    "message": "Обележивачи"
+  },
+  "downloads": {
+    "message": "Преузимања"
+  },
+  "customize": {
+    "message": "Прилагоди"
+  },
+  "appearance": {
+    "message": "Изглед"
+  },
+  "engine": {
+    "message": "Претраживач"
+  },
+  "system": {
+    "message": "Систем"
+  },
+  "light": {
+    "message": "Светлa"
+  },
+  "dark": {
+    "message": "Тамнa"
+  },
+  "clock": {
+    "message": "Време"
+  },
+  "query": {
+    "message": "Претражите или унесите веб-адресу"
+  },
+  "invalid": {
+    "message": "Неважећи URL"
+  },
+  "search": {
+    "message": "Претражи"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Управљај лозинкама"
+  }
+}

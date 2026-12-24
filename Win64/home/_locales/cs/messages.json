@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Nová karta"
+  },
+  "done": {
+    "message": "Hotovo"
+  },
+  "extensions": {
+    "message": "Rozšíření"
+  },
+  "settings": {
+    "message": "Nastavení"
+  },
+  "passwords": {
+    "message": "Hesla"
+  },
+  "history": {
+    "message": "Historie"
+  },
+  "bookmarks": {
+    "message": "Záložky"
+  },
+  "downloads": {
+    "message": "Stažené soubory"
+  },
+  "customize": {
+    "message": "Personalizovat"
+  },
+  "appearance": {
+    "message": "Vzhled"
+  },
+  "engine": {
+    "message": "Vyhledávač"
+  },
+  "system": {
+    "message": "Systém"
+  },
+  "light": {
+    "message": "Světlé"
+  },
+  "dark": {
+    "message": "Tmavé"
+  },
+  "clock": {
+    "message": "Čas"
+  },
+  "query": {
+    "message": "Zadejte dotaz nebo webovou adresu"
+  },
+  "invalid": {
+    "message": "Neplatná adresa URL"
+  },
+  "search": {
+    "message": "Vyhledávání"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Spravovat hesla"
+  }
+}

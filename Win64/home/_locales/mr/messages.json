@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "नवीन टॅब"
+  },
+  "done": {
+    "message": "पूर्ण झाले"
+  },
+  "extensions": {
+    "message": "विस्तार"
+  },
+  "settings": {
+    "message": "सेटिंग्ज"
+  },
+  "passwords": {
+    "message": "पासवर्ड"
+  },
+  "history": {
+    "message": "इतिहास"
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "downloads": {
+    "message": "डाउनलोड"
+  },
+  "customize": {
+    "message": "कस्टमाइझ करा"
+  },
+  "appearance": {
+    "message": "स्वरूप"
+  },
+  "engine": {
+    "message": "शोध इंजिन"
+  },
+  "system": {
+    "message": "सिस्टम"
+  },
+  "light": {
+    "message": "फिकट"
+  },
+  "dark": {
+    "message": "गडद"
+  },
+  "clock": {
+    "message": "वेळ"
+  },
+  "query": {
+    "message": "वेब पत्ता शोधा किंवा टाइप करा"
+  },
+  "invalid": {
+    "message": "चुकीची URL"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "flash": {
+    "message": "फ्लॅश"
+  },
+  "managePasswords": {
+    "message": "पासवर्ड व्यवस्थापित करा"
+  }
+}

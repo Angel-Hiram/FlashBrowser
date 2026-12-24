@@ -1,0 +1,29 @@
+# Flash Browser 1.0.0 • Windows 32-bit
+
+## Build the launcher
+
+Use Rust 1.88.0 with LLVM-MinGW on Linux. Put the LLVM-MinGW bin directory on PATH and install a native host C compiler. Install the Rust target with rustup. Set UNWIND_DIR to an absolute directory containing the matching i686 LLVM-MinGW static libunwind.a. Run the following in this directory with Bash.
+
+```bash
+rustup target add i686-pc-windows-gnullvm
+export CC_i686_pc_windows_gnullvm=i686-w64-mingw32-clang
+export AR_i686_pc_windows_gnullvm=llvm-ar
+export CARGO_TARGET_I686_PC_WINDOWS_GNULLVM_LINKER=i686-w64-mingw32-clang
+export CARGO_TARGET_I686_PC_WINDOWS_GNULLVM_RUSTFLAGS="-L native=$UNWIND_DIR"
+export WINDRES=i686-w64-mingw32-windres
+cargo test --locked
+cargo build --locked --release --target i686-pc-windows-gnullvm
+```
+
+To try just the launcher, close Flash Browser and copy target/i686-pc-windows-gnullvm/release/FlashBrowser.exe into a fresh extraction of the matching Windows 32-bit portable ZIP. Run FlashBrowser.exe --verify on Windows and check Data/verification.txt.
+
+## Assemble the complete ZIP
+
+Install Python 3.11 or later, pefile 2024.8.26 and 7-Zip (7z on PATH) or libarchive-c with native libarchive. Use the original Hibbiki **32-bit** chrome.nosync.7z listed in NOTICES.txt. Supply an authorized unmodified 32-bit PPAPI DLL, also identified as Plugins/32bit.dll in the matching portable release. Replace the example paths below with your input files.
+
+```bash
+python3 -m pip install pefile==2024.8.26
+python3 tools/package.py --bin target/i686-pc-windows-gnullvm/release --engine /path/to/chrome.nosync.7z --plugin /path/to/32bit.dll
+```
+
+Output is dist/FlashBrowser-1.0.0-Portable-Win32.zip. The packager validates the exact binary inputs and checks the customized Chromium binaries against assets/chrome-*.sha256. Native changes are version-specific. The two editions have different offsets and hashes. See the archive's top-level README for a file guide and safety notes.

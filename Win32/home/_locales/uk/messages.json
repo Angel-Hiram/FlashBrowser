@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Нова вкладка"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "extensions": {
+    "message": "Розширення"
+  },
+  "settings": {
+    "message": "Налаштування"
+  },
+  "passwords": {
+    "message": "Паролі"
+  },
+  "history": {
+    "message": "Історія"
+  },
+  "bookmarks": {
+    "message": "Закладки"
+  },
+  "downloads": {
+    "message": "Завантаження"
+  },
+  "customize": {
+    "message": "Налаштувати"
+  },
+  "appearance": {
+    "message": "Зовнішній вигляд"
+  },
+  "engine": {
+    "message": "Пошукова система"
+  },
+  "system": {
+    "message": "Система"
+  },
+  "light": {
+    "message": "Світла"
+  },
+  "dark": {
+    "message": "Темна"
+  },
+  "clock": {
+    "message": "Час"
+  },
+  "query": {
+    "message": "Введіть пошуковий запит чи веб-адресу"
+  },
+  "invalid": {
+    "message": "Недійсна URL-адреса"
+  },
+  "search": {
+    "message": "Пошук"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Керувати паролями"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Новая вкладка"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "extensions": {
+    "message": "Расширения"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "passwords": {
+    "message": "Пароли"
+  },
+  "history": {
+    "message": "История"
+  },
+  "bookmarks": {
+    "message": "Закладки"
+  },
+  "downloads": {
+    "message": "Скачанные файлы"
+  },
+  "customize": {
+    "message": "Настроить"
+  },
+  "appearance": {
+    "message": "Внешний вид"
+  },
+  "engine": {
+    "message": "Поисковая система"
+  },
+  "system": {
+    "message": "Система"
+  },
+  "light": {
+    "message": "Светлый"
+  },
+  "dark": {
+    "message": "Темный"
+  },
+  "clock": {
+    "message": "Время"
+  },
+  "query": {
+    "message": "Введите адрес или поисковый запрос"
+  },
+  "invalid": {
+    "message": "Недействительный URL"
+  },
+  "search": {
+    "message": "Поиск"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Настройки паролей"
+  }
+}

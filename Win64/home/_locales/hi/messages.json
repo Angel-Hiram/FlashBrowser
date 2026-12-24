@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "नया टैब"
+  },
+  "done": {
+    "message": "हो गया"
+  },
+  "extensions": {
+    "message": "एक्‍सटेंशन"
+  },
+  "settings": {
+    "message": "सेटिंग"
+  },
+  "passwords": {
+    "message": "पासवर्ड"
+  },
+  "history": {
+    "message": "इतिहास"
+  },
+  "bookmarks": {
+    "message": "बुकमार्क"
+  },
+  "downloads": {
+    "message": "डाउनलोड"
+  },
+  "customize": {
+    "message": "पसंद के मुताबिक बनाएं"
+  },
+  "appearance": {
+    "message": "प्रकटन"
+  },
+  "engine": {
+    "message": "सर्च इंजन"
+  },
+  "system": {
+    "message": "सिस्टम"
+  },
+  "light": {
+    "message": "हल्का"
+  },
+  "dark": {
+    "message": "गहरा"
+  },
+  "clock": {
+    "message": "समय"
+  },
+  "query": {
+    "message": "वेब पता खोजें या लिखें"
+  },
+  "invalid": {
+    "message": "गलत यूआरएल"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "flash": {
+    "message": "फ़्लैश"
+  },
+  "managePasswords": {
+    "message": "पासवर्ड प्रबंधित करें"
+  }
+}

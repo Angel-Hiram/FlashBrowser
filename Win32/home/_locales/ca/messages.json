@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "Pestanya nova"
+  },
+  "done": {
+    "message": "Fet"
+  },
+  "extensions": {
+    "message": "Extensions"
+  },
+  "settings": {
+    "message": "Configuració"
+  },
+  "passwords": {
+    "message": "Contrasenyes"
+  },
+  "history": {
+    "message": "Historial"
+  },
+  "bookmarks": {
+    "message": "Adreces d'interès"
+  },
+  "downloads": {
+    "message": "Baixades"
+  },
+  "customize": {
+    "message": "Personalitza"
+  },
+  "appearance": {
+    "message": "Aparença"
+  },
+  "engine": {
+    "message": "Motor de cerca"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Clar"
+  },
+  "dark": {
+    "message": "Fosc"
+  },
+  "clock": {
+    "message": "Hora"
+  },
+  "query": {
+    "message": "Cerca o escriu l'adreça web"
+  },
+  "invalid": {
+    "message": "URL no vàlid"
+  },
+  "search": {
+    "message": "Cerca"
+  },
+  "flash": {
+    "message": "Flash"
+  },
+  "managePasswords": {
+    "message": "Gestiona les contrasenyes"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "newTab": {
+    "message": "አዲስ ትር"
+  },
+  "done": {
+    "message": "ተከናውኗል"
+  },
+  "extensions": {
+    "message": "ቅጥያዎች"
+  },
+  "settings": {
+    "message": "ቅንብሮች"
+  },
+  "passwords": {
+    "message": "የይለፍ ቃላት"
+  },
+  "history": {
+    "message": "ታሪክ"
+  },
+  "bookmarks": {
+    "message": "ዕልባቶች"
+  },
+  "downloads": {
+    "message": "የወረዱ"
+  },
+  "customize": {
+    "message": "አብጅ"
+  },
+  "appearance": {
+    "message": "ገጽታ"
+  },
+  "engine": {
+    "message": "የፍለጋ ፕሮግራም"
+  },
+  "system": {
+    "message": "ስርዓት"
+  },
+  "light": {
+    "message": "ብርሃን"
+  },
+  "dark": {
+    "message": "ጨለማ"
+  },
+  "clock": {
+    "message": "ሰዓት"
+  },
+  "query": {
+    "message": "የድር አድራሻ ይፈልጉ ወይም ይተይቡ"
+  },
+  "invalid": {
+    "message": "ልክ ያልሆነ ዩአርኤል"
+  },
+  "search": {
+    "message": "ፍለጋ "
+  },
+  "flash": {
+    "message": "ብልጭታ"
+  },
+  "managePasswords": {
+    "message": "የይለፍ ቃሎችን አስተዳድር"
+  }
+}
