@@ -1,9 +1,9 @@
-FLASH BROWSER PORTABLE 1.0.1
+FLASH BROWSER PORTABLE 1.0.2
 
 Independent adaptation of the supplied FlashBrowser-master archive
 (c588cb635a47bf9937816537f82d7265c8ac1ab9), credited to Maatt and later
-contributors. The original package declares ISC. The launcher, player shell
-and built-in new tab page in this adaptation replace the Electron application.
+contributors. The original package declares ISC. The launcher and built-in new tab
+page in this adaptation replace the Electron application.
 
 Chromium is copyright The Chromium Authors. See CHROMIUM-LICENSE.txt
 and chrome://credits for additional Chromium component notices.

@@ -1,6 +1,26 @@
 from branding import write_resources
 from localize import pack_resources
 import gzip,re
+from pathlib import Path
+import tomllib
+
+
+def label_versions(resources):
+    """Show the launcher version separately from Chromium's engine version."""
+    manifest = Path(__file__).resolve().parents[1] / 'Cargo.toml'
+    version = tomllib.loads(manifest.read_text(encoding='utf-8'))['package']['version']
+    if not re.fullmatch(r'[0-9]+[.][0-9]+[.][0-9]+', version):
+        raise ValueError('Unexpected Flash Browser version')
+    source = gzip.decompress(resources[13103])
+    title = b'<h1 class="product-title">$i18n{aboutProductTitle}'
+    engine = b'$i18n{aboutBrowserVersion}'
+    if source.count(title) != 1 or source.count(engine) != 1:
+        raise ValueError('Unexpected About page layout')
+    source = source.replace(title, title + b' ' + version.encode('ascii'))
+    source = source.replace(engine, b'Chromium &middot; ' + engine)
+    resources[13103] = gzip.compress(source, mtime=0)
+
+
 def update_languages(folder):
     packs=list((folder/'Locales').glob('*.pak'))
     assert len(packs)==53
@@ -33,6 +53,7 @@ def update(folder):
     s,n=re.subn(rb'<cr-link-row id="advanced-protection-program-link"[^>]*>\s*</cr-link-row>',b'',s)
     assert n==1 and b'advanced-protection-program-link' not in s
     r[13104]=gzip.compress(s,mtime=0)
+    label_versions(r)
     remove_store_message(r)
     remove_store_footer(r)
     write_resources(p,r)

@@ -1,6 +1,10 @@
-# Flash Browser 1.0.1 • Windows 32-bit
+# Flash Browser 1.0.2 • Windows 32-bit
 
-## Build the launcher
+## Windows 7 and newer
+
+For a compatibility launcher, run `./build-win7.sh 32` from the repository root. See [build prerequisites and testing](../DEVELOPMENT.md#windows-7-and-newer). Use `--bin target/build32` when packaging this edition.
+
+## Standard LLVM-MinGW launcher
 
 Use Rust 1.88.0 with LLVM-MinGW on Linux. Put the LLVM-MinGW bin directory on PATH and install a native host C compiler. Install the Rust target with rustup. Set UNWIND_DIR to an absolute directory containing the matching i686 LLVM-MinGW static libunwind.a. Run the following in this directory with Bash.
 
@@ -28,4 +32,4 @@ python3 -m pip install pefile==2024.8.26
 python3 tools/package.py --bin target/i686-pc-windows-gnullvm/release --engine /path/to/chrome.nosync.7z --plugin /path/to/32bit.dll
 ```
 
-Output is dist/FlashBrowser-1.0.1-Portable-Win32.zip. The packager validates the exact binary inputs and checks the customized Chromium binaries against assets/chrome-*.sha256. Native changes are version-specific. The two editions have different offsets and hashes. See the archive's top-level README for a file guide and safety notes.
+Output is dist/FlashBrowser-1.0.2-Portable-Win32.zip. The packager validates the exact binary inputs and checks the customized Chromium binaries against assets/chrome-*.sha256. Native changes are version-specific. The two editions have different offsets and hashes. See the archive's top-level README for a file guide and safety notes.

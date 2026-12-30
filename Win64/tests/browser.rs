@@ -2,7 +2,6 @@ use anyhow::Result;
 use flash_browser::browser::{launch_plan, Config};
 use serde_json::Value;
 use std::{ffi::OsString, fs, path::Path};
-use url::Url;
 fn config() -> Config {
     serde_json::from_str(include_str!("../portable.json")).unwrap()
 }
@@ -137,33 +136,28 @@ fn flags_and_extension_validation() -> Result<()> {
         .any(|s| s.contains("64bit.dll") || s.contains("allow-outdated")));
     assert!(launch.contains(&format!("--load-extension={}", ext.display())));
     assert!(launch.contains(&"https://example.org/a%20b".to_string()));
-    assert!(args(root, &cfg, &["--test-flash".into()]).is_err());
     Ok(())
 }
 #[test]
-fn local_player_escapes_filenames_and_filters_bad_files() -> Result<()> {
+fn launcher_rejects_local_files_and_removed_options() -> Result<()> {
     let tmp = tempfile::tempdir()?;
     let root = tmp.path();
-    let site = root.join("cats & dogs #1.SWF");
-    fs::write(&site, b"no flash")?;
-    assert!(args(root, &config(), &[site.clone().into_os_string()]).is_err());
-    fs::write(&site, include_bytes!("../assets/check.swf"))?;
-    let cmd = args(
-        root,
-        &config(),
-        &[site.into_os_string(), "--test-flash".into()],
-    )?;
-    let page = Url::parse(&cmd[cmd.len() - 2])?.to_file_path().unwrap();
-    let body = fs::read_to_string(page)?;
-    assert!(body.contains("cats &amp; dogs #1.SWF"));
-    assert!(body.contains("dogs%20%231.SWF"));
-    assert!(body.contains("allowScriptAccess=\"never\""));
-    let movie = fs::read(root.join("Data/Player/check.swf"))?;
-    assert_eq!(&movie[..3], b"FWS");
-    assert_eq!(
-        u32::from_le_bytes(movie[4..8].try_into()?) as usize,
-        movie.len()
-    );
+    let path = root.join("dropped file.SWF");
+    fs::write(&path, b"FWS\x07\x08\x00\x00\x00")?;
+    for input in [
+        path.into_os_string(),
+        "file:///C:/movie.swf".into(),
+        "--open-swf".into(),
+        "--test-flash".into(),
+    ] {
+        assert!(args(root, &config(), &[input]).is_err());
+        assert!(!root.join("Data/Player").exists());
+    }
+    let url = "https://example.org/game";
+    let launch = args(root, &config(), &[url.into()])?;
+    assert!(launch.iter().any(|s| s.starts_with("--ppapi-flash-path=")));
+    assert_eq!(launch.last().map(String::as_str), Some(url));
+    assert!(!root.join("Data/Player").exists());
     Ok(())
 }
 

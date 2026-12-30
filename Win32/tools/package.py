@@ -17,10 +17,7 @@ from brand import brand, ROOT
 
 ENGINE = '766262503bdf774beeb64965973e541314988c6a8e218789b8d65258f4e842b4'
 FLASH = '2b37e916199e1ef8e8e76ed44da1c4aaa8b069f6a093cb6db5c021c83f9c5beb'
-APP = 'FlashBrowser-1.0.1-Win32'
-COMMANDS = {
-    'Open SWF': '--open-swf',
-}
+APP = 'FlashBrowser-1.0.2-Win32'
 
 def check(path, digest):
     with path.open('rb') as f:
@@ -87,10 +84,6 @@ def package(args):
         shutil.copyfile(ROOT/'Extensions-README.txt',folder/'Extensions/README.txt')
         for doc in ['START HERE.txt','CHROMIUM-LICENSE.txt','NOTICES.txt','portable.json']:
             shutil.copyfile(ROOT/doc,folder/doc)
-        for name,command in COMMANDS.items():
-            (folder/(name+'.cmd')).write_bytes(
-                ('@echo off\r\nsetlocal DisableDelayedExpansion\r\n'
-                 'start "" "%~dp0FlashBrowser.exe" '+command+'\r\n').encode('ascii'))
         zip_path=Path(work)/'portable.zip'
         with zipfile.ZipFile(zip_path,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
             for p in sorted(folder.rglob('*')):
@@ -107,5 +100,5 @@ if __name__=='__main__':
     parser.add_argument('--engine',type=Path,required=True,help='Original chrome.nosync.7z')
     parser.add_argument('--plugin',type=Path,required=True,help='Adobe Flash Player 32.0.0.371 x86 PPAPI DLL')
     parser.add_argument('--bin',type=Path,default=ROOT/'target/release')
-    parser.add_argument('--out',type=Path,default=ROOT/'dist/FlashBrowser-1.0.1-Portable-Win32.zip')
+    parser.add_argument('--out',type=Path,default=ROOT/'dist/FlashBrowser-1.0.2-Portable-Win32.zip')
     package(parser.parse_args())

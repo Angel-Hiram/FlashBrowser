@@ -6,7 +6,6 @@ use sha2::{Digest, Sha256};
 use std::{
     ffi::OsString,
     fs,
-    io::{Read, Write},
     path::Path,
     process::Command,
 };
@@ -213,7 +212,7 @@ fn initialize_single_user(root: &Path, user_data: &Path, target: &Path) -> Resul
 }
 
 // Chromium 87 drops ordinary Flash exceptions on exit. Its per-profile
-// plugin allow list accepts scheme patterns. Leave local files on Ask first.
+// plugin allow list accepts scheme patterns.
 // The settings below are confined to the portable profile.
 fn apply_options(prefs: &mut Value, sites: &[String]) -> Result<bool> {
     fn put(root: &mut Value, path: &[&str], value: Value) -> Result<bool> {
@@ -373,7 +372,7 @@ pub fn launch_plan(root: &Path, config: &Config, inputs: &[OsString]) -> Result<
     }
     let mut pages = Vec::new();
     for arg in inputs {
-        let s = arg.to_str().context("Invalid input path")?;
+        let s = arg.to_str().context("Invalid launch argument")?;
         let page = match s {
             "--incognito" => {
                 chrome.arg(s);
@@ -381,8 +380,6 @@ pub fn launch_plan(root: &Path, config: &Config, inputs: &[OsString]) -> Result<
             }
             "--extensions" => "chrome://extensions/".into(),
             "--flash-settings" => "chrome://settings/content/flash".into(),
-            "--test-flash" if config.flash => player(root, None)?,
-            "--test-flash" => bail!("Flash is disabled in portable.json."),
             _ if s.starts_with('-') => bail!("Unknown Flash Browser option: {s}"),
             _ if s.starts_with("https://") || s.starts_with("http://") => {
                 let url = Url::parse(s)?;
@@ -392,77 +389,11 @@ pub fn launch_plan(root: &Path, config: &Config, inputs: &[OsString]) -> Result<
                 );
                 url.to_string()
             }
-            _ => {
-                ensure!(config.flash, "Flash is disabled in portable.json.");
-                player(root, Some(Path::new(s)))?
-            }
+            _ => bail!("Enter an HTTP or HTTPS address to open a website."),
         };
         pages.push(page);
     }
     seed_profile(root, &sites).context("Choose a writable location for Flash Browser.")?;
     chrome.args(pages);
     Ok(chrome)
-}
-
-fn file_url(path: &Path) -> Result<String> {
-    Url::from_file_path(path)
-        .map(String::from)
-        .map_err(|_| anyhow::anyhow!("Invalid file path"))
-}
-fn html(text: &str) -> String {
-    text.replace('&', "&amp;")
-        .replace('<', "&lt;")
-        .replace('>', "&gt;")
-        .replace('"', "&quot;")
-        .replace('\'', "&#39;")
-}
-// Standalone SWFs are embedded in a local HTML document so Chromium doesn't
-// treat a direct SWF navigation as a download. There is no listening HTTP port.
-fn player(root: &Path, source: Option<&Path>) -> Result<String> {
-    let dir = root.join("Data/Player");
-    fs::create_dir_all(&dir)?;
-    let (path, name, tip) = if let Some(src) = source {
-        ensure!(
-            src.extension()
-                .is_some_and(|s| s.eq_ignore_ascii_case("swf"))
-                && src.is_file(),
-            "Drop a local .swf file on FlashBrowser.exe or enter an HTTP(S) URL."
-        );
-        let mut header = [0; 8];
-        fs::File::open(src)?.read_exact(&mut header)?;
-        ensure!(
-            matches!(&header[..3], b"FWS" | b"CWS" | b"ZWS"),
-            "The selected file has no SWF header."
-        );
-        let path = std::path::absolute(src)?;
-        let title = src
-            .file_name()
-            .context("No SWF name")?
-            .to_string_lossy()
-            .to_string();
-        (
-            path,
-            title,
-            "Allow Flash only for trusted files. Press F11 for full screen.",
-        )
-    } else {
-        let path = dir.join("check.swf");
-        fs::write(&path, include_bytes!("../assets/check.swf"))?;
-        (
-            path,
-            "Flash playback test".into(),
-            "A large white check mark on a green background means Flash rendered the movie.",
-        )
-    };
-    let url = file_url(&path)?;
-    let key = format!("{:x}", Sha256::digest(url.as_bytes()));
-    let page = dir.join(format!("{}.html", &key[..24]));
-    let html_page = include_str!("../assets/player.html")
-        .replace("{{TIP}}", tip)
-        .replace("{{URL}}", &html(&url))
-        .replace("{{TITLE}}", &html(&name));
-    let mut temp = NamedTempFile::new_in(&dir)?;
-    temp.write_all(html_page.as_bytes())?;
-    temp.persist(&page)?;
-    file_url(&page)
 }

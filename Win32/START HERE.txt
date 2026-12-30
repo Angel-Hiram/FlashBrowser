@@ -1,4 +1,4 @@
-FLASH BROWSER 1.0.1   /   WINDOWS x86 (32-BIT)
+FLASH BROWSER 1.0.2   /   WINDOWS x86 (32-BIT)
 
 This edition targets 32-bit Windows 10. Keep it in a separate folder
 from the 64-bit edition. The two editions use different plug-in DLLs.
@@ -13,8 +13,8 @@ START
   1. Extract the whole ZIP into a writable folder without commas. A short path
      on a local or removable drive works best. No installation is required.
   2. Open FlashBrowser.exe. Always use this launcher for the portable profile.
-  3. Hardware acceleration is under Settings > System. Restart after changing
-     it. This build was tested under Wine with hardware acceleration off.
+  3. To change hardware acceleration, go to Settings > System and restart
+     the browser.
 
 DOWNLOADS AND BROWSER DATA
   Files save automatically to your Windows Downloads folder by default.
@@ -43,13 +43,9 @@ HOME AND SEARCH
   Home uses the display language from Settings, Languages. Close all
   windows and reopen FlashBrowser.exe after a language change.
 
-PLAY FLASH
-  Open SWF.cmd lets you choose a local Flash file. You can also drop a .swf
-  file onto FlashBrowser.exe. Click the plug-in area and choose Allow.
-  The local player disables script access and networking for the Flash file.
-  Standalone Flash files work best. Some games need their original website or
-  companion files. Local player HTML files in Data\Player reference original
-  paths, so reopen the SWF after moving it.
+FLASH ON WEBSITES
+  Enter the address of a trusted Flash website in the address bar.
+  The bundled plug-in handles compatible content on the page.
 
   The launcher reads flash_sites in portable.json on each start. The default
   matches all HTTP and HTTPS sites. Chromium may label the rules as managed.
@@ -65,8 +61,8 @@ PLAY FLASH
 
   For manual approval, turn on Ask first at chrome://settings/content/flash.
   Chromium clears manual grants after a session. The flash_sites list persists.
-  Local files still use the normal Flash prompt. To disable the bundled player,
-  set "flash" to false and restart using FlashBrowser.exe.
+  To disable the bundled plug-in, set "flash" to false in portable.json
+  and restart FlashBrowser.exe.
 
 EXTENSIONS
   Only use trusted Manifest V2 extensions compatible with Chromium 87.

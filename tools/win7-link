@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -eu
+args=()
+for arg; do
+    case "$arg" in
+        rsbegin.o|rsend.o) arg="$CARGO_TARGET_DIR/crt/$arg" ;;
+    esac
+    args+=("$arg")
+done
+exec "$MINGW_CC" "${args[@]}"
