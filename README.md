@@ -1,32 +1,33 @@
 <div align="center">
-  <img src="Win64/home/icon.png" alt="" width="80">
+  <img src="Win64/home/icon.png" alt="Flash Browser" width="96">
   <h1>Flash Browser</h1>
   <p>Play classic Flash games, revisit archived websites, and open local SWF files on Windows.</p>
-  <p><strong>v1.0.0</strong> · Windows x64 and x86 · Portable · 53 interface languages</p>
+  <p><strong>Source v1.0.1</strong> · Windows x64 and x86 · Portable · 53 interface languages</p>
   <p><a href="#download">Download</a> · <a href="#play-a-flash-game">Play a game</a> · <a href="#control-flash-playback">Playback settings</a> · <a href="#build-from-source">Build from source</a></p>
 </div>
 
 Flash Browser pairs **Chromium 87.0.4280.141** with **Adobe Flash Player 32.0.0.371**. It runs Flash content through the original PPAPI plug-in. A Rust launcher manages the portable profile, local files, extensions, and Windows taskbar shortcut.
 
 > [!WARNING]
-> Chromium 87 and Flash Player no longer receive security fixes. **Flash runs automatically on every HTTP and HTTPS site by default**, including embedded content. Avoid entering personal information.
+> Chromium 87 and Flash Player no longer receive security fixes. **Flash runs automatically on every HTTP and HTTPS site by default**, including embedded content. Use only trusted content in an isolated environment, preferably offline. Avoid entering personal information.
 
 > [!NOTE]
 > ChatGPT Codex assisted with all of Flash Browser's code and documentation. AI-generated code and instructions may contain errors.
 
+## What changed in 1.0.1
+
+- The round Flash Browser logo appears on the launcher, New Tab page and About page.
+- Both Windows launchers include the runtime needed to start without a separate `libunwind.dll`.
+- Windows shortcuts use a dedicated icon file. Each edition extracts into its own versioned folder.
+
 ## Download
 
-Open **Releases** on this repository and expand **Assets** under version 1.0.0. Choose the portable ZIP for your Windows system.
-
-| Windows system | File |
-| --- | --- |
-| 64-bit Windows 10 or 11 | `FlashBrowser-1.0.0-Portable-Win64.zip` |
-| 32-bit Windows 10 | `FlashBrowser-1.0.0-Portable-Win32.zip` |
+[**Open the latest portable release**](https://github.com/Angel-Hiram/FlashBrowser/releases/latest) and expand **Assets**. Choose **Win64** for 64-bit Windows or **Win32** for 32-bit Windows. The version on the release page may differ from the source version above.
 
 Unsure which one to choose? Open **Settings → System → About** in Windows and check **System type**.
 
-1. Extract the entire ZIP into a writable folder. Avoid commas in the folder path.
-2. Launch **`FlashBrowser.exe`**. No installation is required.
+1. Close Flash Browser and unpin any previous shortcut. Extract the entire ZIP into a new writable folder. Avoid commas in the folder path.
+2. Launch **`FlashBrowser.exe`**. In version 1.0.1, keep `FlashBrowser-Round.ico` beside the launcher.
 3. To pin it to the taskbar, right-click the **Flash Browser** shortcut created in that folder after the first launch. If you move the folder, open the launcher again and replace the old pin.
 
 The **Code → Download ZIP** option on GitHub downloads the project source. To run the browser without compiling it, use a portable release above.
@@ -41,7 +42,7 @@ If a game opens to a blank screen, it may need files or services from its origin
 
 ## Control Flash playback
 
-Close all browser windows before editing `portable.json`. To limit automatic playback to one site, replace the value of `flash_sites` with the origin you trust. For example, this configuration allows automatic playback on the specified HTTPS site only.
+Close all browser windows before editing `portable.json`. To limit automatic playback to one site, replace the value of `flash_sites` with the origin you trust. For example, this configuration allows automatic playback only on the listed HTTPS sites.
 
 ```json
 {
