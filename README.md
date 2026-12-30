@@ -1,12 +1,12 @@
 <div align="center">
   <img src="Win64/home/icon.png" alt="Flash Browser" width="96">
   <h1>Flash Browser</h1>
-  <p>Play classic Flash games, revisit archived websites, and open local SWF files on Windows.</p>
-  <p><strong>Source v1.0.1</strong> · Windows x64 and x86 · Portable · 53 interface languages</p>
-  <p><a href="#download">Download</a> · <a href="#play-a-flash-game">Play a game</a> · <a href="#control-flash-playback">Playback settings</a> · <a href="#build-from-source">Build from source</a></p>
+  <p>Play classic Flash games and explore archived websites on Windows.</p>
+  <p><strong>v1.0.2</strong> · Windows x64 and x86 · Portable · 53 interface languages</p>
+  <p><a href="#new-in-v102">What’s new</a> · <a href="#download">Download</a> · <a href="#play-a-flash-game">Play a game</a> · <a href="#control-flash-playback">Playback settings</a> · <a href="#build-from-source">Build from source</a></p>
 </div>
 
-Flash Browser pairs **Chromium 87.0.4280.141** with **Adobe Flash Player 32.0.0.371**. It runs Flash content through the original PPAPI plug-in. A Rust launcher manages the portable profile, local files, extensions, and Windows taskbar shortcut.
+Flash Browser pairs **Chromium 87.0.4280.141** with **Adobe Flash Player 32.0.0.371**. It runs Flash content through the original PPAPI plug-in. A Rust launcher manages the portable profile, extensions, and Windows taskbar shortcut.
 
 > [!WARNING]
 > Chromium 87 and Flash Player no longer receive security fixes. **Flash runs automatically on every HTTP and HTTPS site by default**, including embedded content.
@@ -14,15 +14,17 @@ Flash Browser pairs **Chromium 87.0.4280.141** with **Adobe Flash Player 32.0.0.
 > [!NOTE]
 > ChatGPT Codex assisted with all of Flash Browser's code and documentation. AI-generated code and instructions may contain errors.
 
-## What changed in 1.0.1
+## New in v1.0.2
 
-- The round Flash Browser logo appears on the launcher, New Tab page and About page.
-- Both Windows launchers include the runtime needed to start without a separate `libunwind.dll`.
-- Windows shortcuts use a dedicated icon file. Each edition extracts into its own versioned folder.
+Upgrading from v1.0.1? Extract the new ZIP into a fresh folder so the old `Open SWF.cmd` script doesn’t carry over.
+
+- **Flash on websites.** Embedded Flash content still plays through the bundled plug-in. The launcher no longer opens standalone SWF files. The file picker, drag-and-drop playback, local player page, and bundled playback test have also been removed.
+- **Windows compatibility.** Both launchers now target Windows 7 SP1, 8, 8.1, 10, and 11. They use Rust’s Windows 7 targets to avoid startup dependencies missing on older systems. Native Windows testing is still pending.
+- **Version display.** The About page shows Flash Browser 1.0.2 separately from Chromium 87.0.4280.141. Windows file properties also show 1.0.2 for `FlashBrowser.exe`.
 
 ## Download
 
-[**Open the latest portable release**](https://github.com/Angel-Hiram/FlashBrowser/releases/latest) and expand **Assets**. Choose **Win64** for 64-bit Windows or **Win32** for 32-bit Windows. The version on the release page may differ from the source version above.
+Check [GitHub Releases](https://github.com/Angel-Hiram/FlashBrowser/releases) for **v1.0.2** and expand **Assets**. If v1.0.2 isn’t listed yet, the available downloads are for earlier versions. Choose **Win64** for 64-bit Windows or **Win32** for 32-bit Windows.
 
 Unsure which one to choose? Open **Settings → System → About** in Windows and check **System type**.
 
@@ -34,11 +36,7 @@ The **Code → Download ZIP** option on GitHub downloads the project source. To 
 
 ## Play a Flash game
 
-**From your computer** — Run `Open SWF.cmd` and choose a `.swf` file, or drag the file onto `FlashBrowser.exe`. If prompted, click the plug-in area and select **Allow**.
-
-**From a website** — Enter the address of a trusted Flash site in the address bar. The bundled player handles compatible content automatically.
-
-If a game opens to a blank screen, it may need files or services from its original website. The local player restricts networking and script access. A standalone SWF is the best choice for offline play.
+Enter the address of a trusted Flash website in the address bar. The bundled plug-in handles compatible content automatically. If a game opens to a blank screen, it may depend on files or services from its original website.
 
 ## Control Flash playback
 
