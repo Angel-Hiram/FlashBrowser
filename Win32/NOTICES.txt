@@ -1,4 +1,4 @@
-FLASH BROWSER PORTABLE 1.0.0
+FLASH BROWSER PORTABLE 1.0.1
 
 Independent adaptation of the supplied FlashBrowser-master archive
 (c588cb635a47bf9937816537f82d7265c8ac1ab9), credited to Maatt and later
@@ -9,7 +9,7 @@ Chromium is copyright The Chromium Authors. See CHROMIUM-LICENSE.txt
 and chrome://credits for additional Chromium component notices.
 Chromium 87.0.4280.141 x86 comes from Hibbiki's community no-sync build.
 The executable, library and About screen product icons use the
-user-requested Flash Player mark. Windows product and description metadata,
+Flash Browser logo. Windows product and description metadata,
 window titles and selected UI labels carry the Flash Browser name.
 The bundled Chromium Settings resources omit the printing section,
 printer links, Cloud Print routes and profile editing. Single-user mode

@@ -31,6 +31,7 @@ use windows::{
                 IShellLinkW,
                 PropertiesSystem::{IPropertyStore, SHGetPropertyStoreForWindow, PROPERTYKEY},
                 SetCurrentProcessExplicitAppUserModelID, ShellLink,
+                SHChangeNotify, SHCNE_UPDATEITEM, SHCNF_PATHW,
             },
             WindowsAndMessaging::{
                 EnumWindows, GetClassNameW, GetWindow, GetWindowThreadProcessId, IsWindowVisible,
@@ -79,18 +80,26 @@ fn property(store: &IPropertyStore, key: &PROPERTYKEY, value: &str) -> Result<()
 pub struct Shell {
     id: String,
     exe: String,
+    icon: String,
 }
 
 impl Shell {
     pub fn start(root: &Path) -> Option<Self> {
         let exe = root.join("FlashBrowser.exe").to_str()?.to_owned();
         let hash = format!("{:x}", Sha256::digest(exe.to_lowercase().as_bytes()));
-        let id = format!("FlashBrowser.Portable.{}", &hash[..16]);
+        // Give the round icon a new shell identity even if the folder was reused.
+        let id = format!("FlashBrowser.Portable.Round.{}", &hash[..16]);
+        let path = root.join("FlashBrowser-Round.ico");
+        let icon = if path.is_file() {
+            path.to_str()?.to_owned()
+        } else {
+            exe.clone()
+        };
         unsafe {
             CoInitializeEx(None, COINIT_APARTMENTTHREADED).ok().ok()?;
             let _ = SetCurrentProcessExplicitAppUserModelID(&HSTRING::from(&id));
         }
-        let shell = Self { id, exe };
+        let shell = Self { id, exe, icon };
         // A pinned copy of this shortcut works even on shells that decline to
         // honor window-level relaunch metadata. Never edit existing taskbar pins.
         let _ = shell.shortcut(root);
@@ -104,7 +113,7 @@ impl Shell {
             let link: IShellLinkW = CoCreateInstance(&ShellLink, None, CLSCTX_INPROC_SERVER)?;
             link.SetPath(&exe)?;
             link.SetWorkingDirectory(&HSTRING::from(root.as_os_str()))?;
-            link.SetIconLocation(&exe, 0)?;
+            link.SetIconLocation(&HSTRING::from(&self.icon), 0)?;
             link.SetDescription(w!("Flash Browser"))?;
             if let Ok(store) = link.cast::<IPropertyStore>() {
                 // Some compatibility layers support links but not shell properties.
@@ -118,7 +127,12 @@ impl Shell {
             let tmp = tempfile::tempdir_in(root)?;
             let name = tmp.path().join("Flash Browser.lnk");
             file.Save(&HSTRING::from(name.as_os_str()), true)?;
-            std::fs::rename(name, dest)?;
+            std::fs::rename(name, &dest)?;
+            // Refresh just our two Explorer entries, without resetting the icon cache.
+            for path in [Path::new(&self.exe), dest.as_path()] {
+                let wide = HSTRING::from(path.as_os_str());
+                SHChangeNotify(SHCNE_UPDATEITEM, SHCNF_PATHW, Some(wide.as_ptr().cast()), None);
+            }
             Ok(())
         }
     }
@@ -127,10 +141,14 @@ impl Shell {
         unsafe {
             let store: IPropertyStore = SHGetPropertyStoreForWindow(hwnd)?;
             let command = format!(r#""{}""#, self.exe);
+            let icon = format!("{},0", self.icon);
             // Avoid refreshing Explorer when the window already matches.
             if store
                 .GetValue(&ID)
                 .is_ok_and(|id| Some(id) == wide_value(&self.id).ok())
+                && store
+                    .GetValue(&ICON)
+                    .is_ok_and(|value| Some(value) == wide_value(&icon).ok())
                 && store
                     .GetValue(&COMMAND)
                     .is_ok_and(|cmd| Some(cmd) == wide_value(&command).ok())
@@ -139,7 +157,7 @@ impl Shell {
             }
             // Explorer reads the relaunch fields when the AppUserModelID is set.
             property(&store, &COMMAND, &command)?;
-            property(&store, &ICON, &format!("{},0", self.exe))?;
+            property(&store, &ICON, &icon)?;
             property(&store, &NAME, &format!("@{},-101", self.exe))?;
             property(&store, &ID, &self.id)?;
             store.Commit()

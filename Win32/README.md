@@ -1,4 +1,4 @@
-# Flash Browser 1.0.0 • Windows 32-bit
+# Flash Browser 1.0.1 • Windows 32-bit
 
 ## Build the launcher
 
@@ -9,11 +9,13 @@ rustup target add i686-pc-windows-gnullvm
 export CC_i686_pc_windows_gnullvm=i686-w64-mingw32-clang
 export AR_i686_pc_windows_gnullvm=llvm-ar
 export CARGO_TARGET_I686_PC_WINDOWS_GNULLVM_LINKER=i686-w64-mingw32-clang
-export CARGO_TARGET_I686_PC_WINDOWS_GNULLVM_RUSTFLAGS="-L native=$UNWIND_DIR"
+export UNWIND_DIR="$(dirname "$(command -v i686-w64-mingw32-clang)")/../i686-w64-mingw32/lib"
 export WINDRES=i686-w64-mingw32-windres
 cargo test --locked
 cargo build --locked --release --target i686-pc-windows-gnullvm
 ```
+
+The build stages only the static libunwind.a for the launcher. Do not add the entire LLVM-MinGW lib directory to RUSTFLAGS. It also contains the import library for libunwind.dll. The packaging step rejects launchers with that dependency.
 
 To try just the launcher, close Flash Browser and copy target/i686-pc-windows-gnullvm/release/FlashBrowser.exe into a fresh extraction of the matching Windows 32-bit portable ZIP. Run FlashBrowser.exe --verify on Windows and check Data/verification.txt.
 
@@ -26,4 +28,4 @@ python3 -m pip install pefile==2024.8.26
 python3 tools/package.py --bin target/i686-pc-windows-gnullvm/release --engine /path/to/chrome.nosync.7z --plugin /path/to/32bit.dll
 ```
 
-Output is dist/FlashBrowser-1.0.0-Portable-Win32.zip. The packager validates the exact binary inputs and checks the customized Chromium binaries against assets/chrome-*.sha256. Native changes are version-specific. The two editions have different offsets and hashes. See the archive's top-level README for a file guide and safety notes.
+Output is dist/FlashBrowser-1.0.1-Portable-Win32.zip. The packager validates the exact binary inputs and checks the customized Chromium binaries against assets/chrome-*.sha256. Native changes are version-specific. The two editions have different offsets and hashes. See the archive's top-level README for a file guide and safety notes.

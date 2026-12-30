@@ -1,4 +1,4 @@
-FLASH BROWSER 1.0.0   /   WINDOWS x86 (32-BIT)
+FLASH BROWSER 1.0.1   /   WINDOWS x86 (32-BIT)
 
 This edition targets 32-bit Windows 10. Keep it in a separate folder
 from the 64-bit edition. The two editions use different plug-in DLLs.
@@ -22,6 +22,8 @@ DOWNLOADS AND BROWSER DATA
   Files already downloaded stay where they are.
 
 PIN TO THE WINDOWS TASKBAR
+  Unpin any old Flash Browser shortcut before pinning this release.
+  Keep FlashBrowser-Round.ico beside the launcher.
   Open FlashBrowser.exe, then find
   the generated Flash Browser shortcut in the same folder. Right-click
   that shortcut and choose Pin to taskbar. On Windows 11, you may need

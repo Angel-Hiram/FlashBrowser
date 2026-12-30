@@ -7,6 +7,8 @@ import subprocess
 import tempfile
 import zipfile
 
+import pefile
+
 from branding import brand_titles, brand_product_icons
 from about_security import update as update_about_security
 from native_home import install as install_home
@@ -15,7 +17,7 @@ from brand import brand, ROOT
 
 ENGINE = '766262503bdf774beeb64965973e541314988c6a8e218789b8d65258f4e842b4'
 FLASH = '2b37e916199e1ef8e8e76ed44da1c4aaa8b069f6a093cb6db5c021c83f9c5beb'
-APP = 'FlashBrowser'
+APP = 'FlashBrowser-1.0.1-Win32'
 COMMANDS = {
     'Open SWF': '--open-swf',
 }
@@ -43,7 +45,22 @@ def unpack(archive, dest):
                         for block in item.get_blocks():
                             f.write(block)
 
+def check_launcher(path):
+    """Reject the wrong Windows target and unbundled toolchain DLLs."""
+    with pefile.PE(str(path), fast_load=True) as pe:
+        if pe.FILE_HEADER.Machine != 0x14c:
+            raise ValueError(f'Wrong launcher architecture: {path}')
+        pe.parse_data_directories(directories=[pefile.DIRECTORY_ENTRY[name] for name in
+            ('IMAGE_DIRECTORY_ENTRY_IMPORT', 'IMAGE_DIRECTORY_ENTRY_DELAY_IMPORT')])
+        for table in ('DIRECTORY_ENTRY_IMPORT', 'DIRECTORY_ENTRY_DELAY_IMPORT'):
+            for entry in getattr(pe, table, []):
+                name = entry.dll.decode('ascii').lower()
+                if name.startswith(('libunwind', 'libgcc_s', 'libwinpthread', 'libc++', 'libstdc++')):
+                    raise ValueError(f'{path} imports {name}. Rebuild with static runtime libraries.')
+
+
 def package(args):
+    check_launcher(args.bin/'FlashBrowser.exe')
     check(args.plugin, FLASH)
     args.out.parent.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory(dir=args.out.parent) as work:
@@ -63,6 +80,7 @@ def package(args):
         install_home(runtime/'87.0.4280.141/resources.pak')
         update_about_security(runtime/'87.0.4280.141')
         shutil.copyfile(args.bin/'FlashBrowser.exe',folder/'FlashBrowser.exe')
+        shutil.copyfile(ROOT/'assets/icon.ico', folder/'FlashBrowser-Round.ico')
         (folder/'Plugins').mkdir()
         shutil.copyfile(args.plugin,folder/'Plugins/32bit.dll')
         (folder/'Extensions').mkdir()
@@ -89,5 +107,5 @@ if __name__=='__main__':
     parser.add_argument('--engine',type=Path,required=True,help='Original chrome.nosync.7z')
     parser.add_argument('--plugin',type=Path,required=True,help='Adobe Flash Player 32.0.0.371 x86 PPAPI DLL')
     parser.add_argument('--bin',type=Path,default=ROOT/'target/release')
-    parser.add_argument('--out',type=Path,default=ROOT/'dist/FlashBrowser-1.0.0-Portable-Win32.zip')
+    parser.add_argument('--out',type=Path,default=ROOT/'dist/FlashBrowser-1.0.1-Portable-Win32.zip')
     package(parser.parse_args())

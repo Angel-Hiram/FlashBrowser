@@ -1,4 +1,4 @@
-FLASH BROWSER 1.0.0   /   WINDOWS x64
+FLASH BROWSER 1.0.1   /   WINDOWS x64
 
 This is a legacy browser for trusted Flash content. Chromium 87 and Adobe
 Flash Player 32.0.0.371 are unsupported and have known vulnerabilities. 
@@ -19,6 +19,8 @@ DOWNLOADS AND BROWSER DATA
   Files already downloaded stay where they are.
 
 PIN TO THE WINDOWS TASKBAR
+  Unpin any old Flash Browser shortcut before pinning this release.
+  Keep FlashBrowser-Round.ico beside the launcher.
   Open FlashBrowser.exe, then find
   the generated Flash Browser shortcut in the same folder. Right-click
   that shortcut and choose Pin to taskbar. On Windows 11, you may need
