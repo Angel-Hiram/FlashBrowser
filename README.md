@@ -9,7 +9,7 @@
 Flash Browser pairs **Chromium 87.0.4280.141** with **Adobe Flash Player 32.0.0.371**. It runs Flash content through the original PPAPI plug-in. A Rust launcher manages the portable profile, local files, extensions, and Windows taskbar shortcut.
 
 > [!WARNING]
-> Chromium 87 and Flash Player no longer receive security fixes. **Flash runs automatically on every HTTP and HTTPS site by default**, including embedded content. Use only trusted content in an isolated environment, preferably offline. Avoid entering personal information.
+> Chromium 87 and Flash Player no longer receive security fixes. **Flash runs automatically on every HTTP and HTTPS site by default**, including embedded content.
 
 > [!NOTE]
 > ChatGPT Codex assisted with all of Flash Browser's code and documentation. AI-generated code and instructions may contain errors.
@@ -27,7 +27,7 @@ Flash Browser pairs **Chromium 87.0.4280.141** with **Adobe Flash Player 32.0.0.
 Unsure which one to choose? Open **Settings → System → About** in Windows and check **System type**.
 
 1. Close Flash Browser and unpin any previous shortcut. Extract the entire ZIP into a new writable folder. Avoid commas in the folder path.
-2. Launch **`FlashBrowser.exe`**. In version 1.0.1, keep `FlashBrowser-Round.ico` beside the launcher.
+2. Launch **`FlashBrowser.exe`**.
 3. To pin it to the taskbar, right-click the **Flash Browser** shortcut created in that folder after the first launch. If you move the folder, open the launcher again and replace the old pin.
 
 The **Code → Download ZIP** option on GitHub downloads the project source. To run the browser without compiling it, use a portable release above.
